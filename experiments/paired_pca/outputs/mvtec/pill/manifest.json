@@ -1,0 +1,1570 @@
+{
+  "dataset": "mvtec",
+  "category": "pill",
+  "seed": 0,
+  "shot": 1,
+  "backbone": "dinov2_vits14",
+  "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "layers": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "size": 448,
+  "fit_rotations": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+  ],
+  "threshold_rotations": [
+    22.5,
+    67.5,
+    112.5,
+    157.5,
+    202.5,
+    247.5,
+    292.5,
+    337.5
+  ],
+  "channels": [
+    "joint",
+    "separate_sum",
+    "d36",
+    "d69",
+    "d912"
+  ],
+  "normal_q95": [
+    0.07524783909320831,
+    0.12103957682847977,
+    0.03716534003615379,
+    0.03764088824391365,
+    0.056662678718566895
+  ],
+  "normal_q99": [
+    0.11089371889829636,
+    0.15172059834003448,
+    0.04668566957116127,
+    0.051301952451467514,
+    0.08925791829824448
+  ],
+  "reference": "/data2/zhangheyao/test_auro/data/mvtec/pill/train/good/000.png",
+  "rank": 624,
+  "segment_ranks": [
+    219,
+    248,
+    157
+  ],
+  "joint_variance": 0.9900177920471493,
+  "segment_variance": 0.9762156355899948,
+  "images": [
+    {
+      "key": "0",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/000_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "1",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/001_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "2",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/002_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "3",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/003_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "4",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/004_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "5",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/005_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "6",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/006_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "7",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/007_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "8",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/008_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "9",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/009_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "10",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/010_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "11",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/011_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "12",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/012_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "13",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/013_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "14",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/014_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "15",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/015_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "16",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/016_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "17",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/017_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "18",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/018.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/018_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "19",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/019.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/019_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "20",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/020.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/020_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "21",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/021.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/021_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "22",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/022.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/022_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "23",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/023.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/023_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "24",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/color/024.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/color/024_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "25",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/000_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "26",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/001_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "27",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/002_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "28",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/003_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "29",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/004_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "30",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/005_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "31",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/006_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "32",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/007_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "33",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/008_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "34",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/009_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "35",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/010_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "36",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/011_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "37",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/012_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "38",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/013_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "39",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/014_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "40",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/015_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "41",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/combined/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/combined/016_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "42",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/000_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "43",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/001_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "44",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/002_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "45",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/003_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "46",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/004_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "47",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/005_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "48",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/006_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "49",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/007_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "50",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/008_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "51",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/009_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "52",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/010_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "53",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/011_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "54",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/012_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "55",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/013_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "56",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/014_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "57",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/015_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "58",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/016_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "59",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/017_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "60",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/018.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/018_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "61",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/019.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/019_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "62",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/contamination/020.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/contamination/020_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "63",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/000_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "64",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/001_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "65",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/002_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "66",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/003_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "67",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/004_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "68",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/005_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "69",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/006_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "70",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/007_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "71",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/008_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "72",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/009_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "73",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/010_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "74",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/011_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "75",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/012_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "76",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/013_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "77",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/014_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "78",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/015_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "79",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/016_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "80",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/017_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "81",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/018.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/018_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "82",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/019.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/019_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "83",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/020.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/020_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "84",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/021.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/021_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "85",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/022.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/022_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "86",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/023.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/023_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "87",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/024.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/024_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "88",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/crack/025.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/crack/025_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "89",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/000_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "90",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/001_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "91",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/002_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "92",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/003_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "93",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/004_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "94",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/005_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "95",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/006_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "96",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/007_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "97",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/008_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "98",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/009_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "99",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/010_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "100",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/011_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "101",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/012_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "102",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/013_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "103",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/014_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "104",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/015_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "105",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/016_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "106",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/017_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "107",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/faulty_imprint/018.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/faulty_imprint/018_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "108",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/000.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "109",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/001.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "110",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/002.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "111",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/003.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "112",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/004.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "113",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/005.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "114",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/006.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "115",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/007.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "116",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/008.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "117",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/009.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "118",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/010.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "119",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/011.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "120",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/012.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "121",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/013.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "122",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/014.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "123",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/015.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "124",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/016.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "125",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/017.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "126",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/018.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "127",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/019.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "128",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/020.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "129",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/021.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "130",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/022.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "131",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/023.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "132",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/024.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "133",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/good/025.png",
+      "mask": null,
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "134",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/pill_type/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/pill_type/000_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "135",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/pill_type/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/pill_type/001_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "136",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/pill_type/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/pill_type/002_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "137",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/pill_type/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/pill_type/003_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "138",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/pill_type/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/pill_type/004_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "139",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/pill_type/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/pill_type/005_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "140",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/pill_type/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/pill_type/006_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "141",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/pill_type/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/pill_type/007_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "142",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/pill_type/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/pill_type/008_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "143",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/000_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "144",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/001_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "145",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/002_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "146",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/003_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "147",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/004_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "148",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/005_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "149",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/006_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "150",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/007_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "151",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/008_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "152",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/009_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "153",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/010_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "154",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/011_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "155",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/012_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "156",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/013_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "157",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/014_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "158",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/015_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "159",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/016_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "160",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/017_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "161",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/018.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/018_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "162",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/019.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/019_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "163",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/020.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/020_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "164",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/021.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/021_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "165",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/022.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/022_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    },
+    {
+      "key": "166",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/pill/test/scratch/023.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/pill/ground_truth/scratch/023_mask.png",
+      "original_wh": [
+        800,
+        800
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+nohup: ignoring input
+GPU=0, Dataset=mvtec, K-shot=1, Seed=0, Alpha=0.5
+Config: multi-diff a=0.5, rotate8, direct448, top1p, seed=0, CSFM=False, mode=full, SASMF=False, FD=False, SUBSPACE=False, HRS=True, HRS-desc=direction, HRS-score=q, HRS-t2=0.5, HRS-beta=0.01
+Class            I-AUROC     I-AP  I-F1max  P-AUROC     P-AP  P-F1max   AU-PRO
+-------------------------------------------------------------------------------------------
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+[DINOv2] model=dinov2_vitb14, blocks=12, layers=[3, 6, 9, 12], patch=14, dim=768
+  [ref] bottle: k=1 seed=0 indices=[0:1] of 209 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] bottle: descriptor=direction, score=q, t2_weight=0.50, rank=959/2304, retained=0.99002, base_calib=(0.042190,0.146998), diff_calib=(0.069285,0.134064)
+bottle            100.00   100.00   100.00    99.00    87.72    82.24    97.58
+  [ref] cable: k=1 seed=0 indices=[0:1] of 224 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] cable: descriptor=direction, score=q, t2_weight=0.50, rank=1305/2304, retained=0.99001, base_calib=(0.091203,0.085161), diff_calib=(0.126122,0.093100)
+cable              95.35    97.68    93.71    95.80    67.04    68.54    91.41
+  [ref] capsule: k=1 seed=0 indices=[0:1] of 219 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] capsule: descriptor=direction, score=q, t2_weight=0.50, rank=1138/2304, retained=0.99001, base_calib=(0.091842,0.117865), diff_calib=(0.123826,0.101353)
+capsule            92.70    98.30    94.88    98.40    51.45    51.34    95.77
+  [ref] carpet: k=1 seed=0 indices=[0:1] of 280 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] carpet: descriptor=direction, score=q, t2_weight=0.50, rank=1173/2304, retained=0.99002, base_calib=(0.096131,0.051662), diff_calib=(0.149311,0.065272)
+carpet            100.00   100.00   100.00    99.55    74.87    71.60    98.72
+  [ref] grid: k=1 seed=0 indices=[0:1] of 264 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] grid: descriptor=direction, score=q, t2_weight=0.50, rank=998/2304, retained=0.99001, base_calib=(0.088391,0.101621), diff_calib=(0.119912,0.132469)
+grid               99.92    99.97    99.13    99.54    55.77    57.06    97.67
+  [ref] hazelnut: k=1 seed=0 indices=[0:1] of 391 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] hazelnut: descriptor=direction, score=q, t2_weight=0.50, rank=1155/2304, retained=0.99002, base_calib=(0.072737,0.109308), diff_calib=(0.112993,0.119794)
+hazelnut           99.93    99.96    99.29    99.60    81.08    77.87    97.96
+  [ref] leather: k=1 seed=0 indices=[0:1] of 245 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] leather: descriptor=direction, score=q, t2_weight=0.50, rank=1095/2304, retained=0.99001, base_calib=(0.067792,0.097305), diff_calib=(0.101964,0.122528)
+leather           100.00   100.00   100.00    99.47    52.14    50.51    99.06
+  [ref] metal_nut: k=1 seed=0 indices=[0:1] of 220 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] metal_nut: descriptor=direction, score=q, t2_weight=0.50, rank=1163/2304, retained=0.99001, base_calib=(0.061388,0.136304), diff_calib=(0.098103,0.131388)
+metal_nut         100.00   100.00   100.00    96.70    80.37    82.25    95.39
+  [ref] pill: k=1 seed=0 indices=[0:1] of 267 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] pill: descriptor=direction, score=q, t2_weight=0.50, rank=1090/2304, retained=0.99000, base_calib=(0.068972,0.125661), diff_calib=(0.105202,0.119797)
+pill               96.94    99.46    95.68    93.93    57.90    59.51    96.38
+  [ref] screw: k=1 seed=0 indices=[0:1] of 320 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] screw: descriptor=direction, score=q, t2_weight=0.50, rank=1086/2304, retained=0.99002, base_calib=(0.074292,0.121602), diff_calib=(0.103652,0.119308)
+screw              90.80    97.08    90.16    98.54    49.05    51.19    94.82
+  [ref] tile: k=1 seed=0 indices=[0:1] of 230 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] tile: descriptor=direction, score=q, t2_weight=0.50, rank=1197/2304, retained=0.99000, base_calib=(0.066899,0.060326), diff_calib=(0.109513,0.078947)
+tile              100.00   100.00   100.00    97.71    68.03    74.29    94.09
+  [ref] toothbrush: k=1 seed=0 indices=[0:1] of 60 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] toothbrush: descriptor=direction, score=q, t2_weight=0.50, rank=1205/2304, retained=0.99002, base_calib=(0.082249,0.143478), diff_calib=(0.119826,0.123124)
+toothbrush         97.50    99.09    94.92    99.01    57.42    63.85    95.21
+  [ref] transistor: k=1 seed=0 indices=[0:1] of 213 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] transistor: descriptor=direction, score=q, t2_weight=0.50, rank=1282/2304, retained=0.99002, base_calib=(0.110211,0.082726), diff_calib=(0.145951,0.088114)
+transistor         94.62    91.75    85.71    88.01    41.26    42.87    68.85
+  [ref] wood: k=1 seed=0 indices=[0:1] of 247 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] wood: descriptor=direction, score=q, t2_weight=0.50, rank=1155/2304, retained=0.99002, base_calib=(0.145281,0.071750), diff_calib=(0.175103,0.047913)
+wood               99.74    99.92    98.36    96.88    73.36    69.15    96.66
+  [ref] zipper: k=1 seed=0 indices=[0:1] of 240 -> ['000.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] zipper: descriptor=direction, score=q, t2_weight=0.50, rank=1013/2304, retained=0.99000, base_calib=(0.114042,0.106462), diff_calib=(0.156181,0.097486)
+zipper             99.32    99.83    98.74    96.82    59.00    56.02    92.08
+
+Mean               97.79    98.87    96.71    97.26    63.76    63.89    94.11 (15/15 classes)
+Done!

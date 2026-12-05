@@ -1,0 +1,4 @@
+dataset,class,n_normal,n_anomaly,q_normal_mean,q_anomaly_mean,q_normal_p95,cohens_d,snr,hrs_rank
+mvtec,carpet,117878,1930,7.2585,43.8172,18.034,5.4393,2.4297,1173
+mvtec,screw,163423,417,2.4644,12.0524,5.8005,5.3282,2.0778,1086
+mvtec,metal_nut,103988,13772,4.4505,13.9899,9.0879,2.8613,1.5394,1163

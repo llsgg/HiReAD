@@ -1,0 +1,30 @@
+/data2/zhangheyao/AAA/NAGL/NAGL/dinov2/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/data2/zhangheyao/AAA/NAGL/NAGL/dinov2/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/data2/zhangheyao/AAA/NAGL/NAGL/dinov2/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+visa candle images 200 {'rank': 629, 'segment_ranks': [223, 248, 158], 'joint_variance': 0.9900259025591205, 'segment_variance': 0.9766972392781518}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+visa capsules images 160 {'rank': 683, 'segment_ranks': [265, 267, 151], 'joint_variance': 0.990044570573247, 'segment_variance': 0.9774426271358946}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+visa cashew images 150 {'rank': 665, 'segment_ranks': [270, 243, 152], 'joint_variance': 0.9900291691661208, 'segment_variance': 0.9769930425383487}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+visa chewinggum images 150 {'rank': 673, 'segment_ranks': [262, 253, 158], 'joint_variance': 0.9900006732604854, 'segment_variance': 0.9766353843997378}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+visa fryum images 150 {'rank': 635, 'segment_ranks': [234, 239, 162], 'joint_variance': 0.9900368652467867, 'segment_variance': 0.9772877107860224}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+visa macaroni1 images 200 {'rank': 660, 'segment_ranks': [237, 254, 169], 'joint_variance': 0.9900475261582605, 'segment_variance': 0.9769824633703288}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+visa macaroni2 images 200 {'rank': 663, 'segment_ranks': [240, 258, 165], 'joint_variance': 0.9900384346802508, 'segment_variance': 0.976766921348245}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+visa pcb1 images 200 {'rank': 692, 'segment_ranks': [257, 261, 174], 'joint_variance': 0.990020057229766, 'segment_variance': 0.9769277815457384}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+visa pcb2 images 200 {'rank': 685, 'segment_ranks': [261, 263, 161], 'joint_variance': 0.9900337271208051, 'segment_variance': 0.9767776676692579}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+visa pcb3 images 201 {'rank': 682, 'segment_ranks': [245, 260, 177], 'joint_variance': 0.9900385044137764, 'segment_variance': 0.9767849396106804}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+visa pcb4 images 201 {'rank': 678, 'segment_ranks': [264, 252, 162], 'joint_variance': 0.9900178140353775, 'segment_variance': 0.9775133134397413}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+visa pipe_fryum images 150 {'rank': 615, 'segment_ranks': [223, 236, 156], 'joint_variance': 0.9900433718701894, 'segment_variance': 0.9765406355523933}

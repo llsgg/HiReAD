@@ -1,0 +1,26 @@
+[
+  {
+    "selection": "Largest true overlap",
+    "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/004.png",
+    "defect_pixels": "9867",
+    "pixels": "200704",
+    "strict_pixels": "196",
+    "strict_defect_pixels": "196",
+    "joint_only_pixels": "5684",
+    "joint_only_defect_pixels": "2151",
+    "separate_only_pixels": "0",
+    "separate_only_defect_pixels": "0"
+  },
+  {
+    "selection": "Largest normal-image alert",
+    "image": "/data2/zhangheyao/test_auro/data/mvtec/hazelnut/test/good/036.png",
+    "defect_pixels": "0",
+    "pixels": "200704",
+    "strict_pixels": "2744",
+    "strict_defect_pixels": "0",
+    "joint_only_pixels": "18620",
+    "joint_only_defect_pixels": "0",
+    "separate_only_pixels": "0",
+    "separate_only_defect_pixels": "0"
+  }
+]

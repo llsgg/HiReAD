@@ -1,0 +1,122 @@
+========== Tue Jul 14 02:08:02 PM CST 2026 ==========
+Dataset=mvtec  Seed=2  Alpha=0.0  HRS=on
+GPU=3, Dataset=mvtec, K-shot=1, Seed=2, Alpha=0.0
+Config: multi-diff a=0.0, rotate8, direct448, top1p, seed=2, CSFM=False, mode=full, SASMF=False, FD=False, SUBSPACE=False, HRS=True, HRS-desc=direction, HRS-score=q, HRS-t2=0.5, HRS-beta=0.01
+Class            I-AUROC     I-AP  I-F1max  P-AUROC     P-AP  P-F1max   AU-PRO
+-------------------------------------------------------------------------------------------
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+[DINOv2] model=dinov2_vitb14, blocks=12, layers=[3, 6, 9, 12], patch=14, dim=768
+  [ref] bottle: k=1 seed=2 indices=[2:3] of 209 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] bottle: descriptor=direction, score=q, t2_weight=0.50, rank=940/2304, retained=0.99002, baseline median=0.042812, tail_scale=0.140338
+bottle            100.00   100.00   100.00    98.96    86.61    81.38    97.50
+  [ref] cable: k=1 seed=2 indices=[2:3] of 224 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] cable: descriptor=direction, score=q, t2_weight=0.50, rank=1274/2304, retained=0.99002, baseline median=0.082832, tail_scale=0.097860
+cable              95.61    97.74    93.10    96.43    68.58    68.90    91.84
+  [ref] capsule: k=1 seed=2 indices=[2:3] of 219 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] capsule: descriptor=direction, score=q, t2_weight=0.50, rank=1144/2304, retained=0.99001, baseline median=0.094936, tail_scale=0.119751
+capsule            94.30    98.79    94.17    98.00    48.27    48.88    94.92
+  [ref] carpet: k=1 seed=2 indices=[2:3] of 280 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] carpet: descriptor=direction, score=q, t2_weight=0.50, rank=1166/2304, retained=0.99002, baseline median=0.093851, tail_scale=0.051280
+carpet            100.00   100.00   100.00    99.50    70.57    70.16    98.58
+  [ref] grid: k=1 seed=2 indices=[2:3] of 264 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] grid: descriptor=direction, score=q, t2_weight=0.50, rank=979/2304, retained=0.99001, baseline median=0.092566, tail_scale=0.119123
+grid               99.83    99.94    99.12    99.52    55.51    56.84    97.44
+  [ref] hazelnut: k=1 seed=2 indices=[2:3] of 391 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] hazelnut: descriptor=direction, score=q, t2_weight=0.50, rank=1110/2304, retained=0.99002, baseline median=0.059463, tail_scale=0.089532
+hazelnut           99.50    99.70    98.59    99.35    73.46    73.10    97.83
+  [ref] leather: k=1 seed=2 indices=[2:3] of 245 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] leather: descriptor=direction, score=q, t2_weight=0.50, rank=1105/2304, retained=0.99001, baseline median=0.070428, tail_scale=0.100536
+leather           100.00   100.00   100.00    99.43    50.80    49.25    99.00
+  [ref] metal_nut: k=1 seed=2 indices=[2:3] of 220 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] metal_nut: descriptor=direction, score=q, t2_weight=0.50, rank=1150/2304, retained=0.99001, baseline median=0.060244, tail_scale=0.117575
+metal_nut         100.00   100.00   100.00    96.70    78.56    79.70    95.47
+  [ref] pill: k=1 seed=2 indices=[2:3] of 267 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] pill: descriptor=direction, score=q, t2_weight=0.50, rank=1104/2304, retained=0.99001, baseline median=0.072180, tail_scale=0.128844
+pill               96.10    99.30    95.56    94.29    60.09    60.76    96.75
+  [ref] screw: k=1 seed=2 indices=[2:3] of 320 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] screw: descriptor=direction, score=q, t2_weight=0.50, rank=1076/2304, retained=0.99002, baseline median=0.081740, tail_scale=0.152020
+screw              88.46    96.02    90.12    98.84    48.15    49.92    94.44
+  [ref] tile: k=1 seed=2 indices=[2:3] of 230 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] tile: descriptor=direction, score=q, t2_weight=0.50, rank=1194/2304, retained=0.99002, baseline median=0.067056, tail_scale=0.050874
+tile              100.00   100.00   100.00    97.62    66.21    73.75    93.81
+  [ref] toothbrush: k=1 seed=2 indices=[2:3] of 60 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] toothbrush: descriptor=direction, score=q, t2_weight=0.50, rank=1229/2304, retained=0.99001, baseline median=0.084403, tail_scale=0.144273
+toothbrush         94.72    98.21    93.10    98.02    45.98    50.99    93.61
+  [ref] transistor: k=1 seed=2 indices=[2:3] of 213 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] transistor: descriptor=direction, score=q, t2_weight=0.50, rank=1286/2304, retained=0.99001, baseline median=0.109242, tail_scale=0.090555
+transistor         92.38    89.29    81.25    87.53    44.43    46.23    69.14
+  [ref] wood: k=1 seed=2 indices=[2:3] of 247 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] wood: descriptor=direction, score=q, t2_weight=0.50, rank=1144/2304, retained=0.99000, baseline median=0.147793, tail_scale=0.071963
+wood               99.82    99.94    99.17    96.61    72.69    68.73    96.50
+  [ref] zipper: k=1 seed=2 indices=[2:3] of 240 -> ['002.png']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[HRS] zipper: descriptor=direction, score=q, t2_weight=0.50, rank=1048/2304, retained=0.99001, baseline median=0.113148, tail_scale=0.111655
+zipper             99.58    99.90    98.74    97.72    60.97    58.70    94.02
+
+Mean               97.35    98.59    96.20    97.23    62.06    62.49    94.06 (15/15 classes)
+Done!
+

@@ -1,0 +1,35 @@
+digraph G {
+  graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.35", ranksep="0.55", fontname="Noto Sans CJK SC"];
+  node [shape=box, style="rounded,filled", fontname="Noto Sans CJK SC", fontsize=11, color="#4B5563", penwidth=1.2, margin="0.12,0.08"];
+  edge [color="#64748B", penwidth=1.3, arrowsize=0.7, fontname="Noto Sans CJK SC", fontsize=9];
+
+  ref [label="1-shot正常参考图", fillcolor="#E0F2FE"];
+  aug [label="8角度旋转扩展\n0°—315°", fillcolor="#E0F2FE"];
+  query [label="测试图像", fillcolor="#FEE2E2"];
+  dino_ref [label="冻结的DINOv2 ViT-B/14\n层3、6、9、12", fillcolor="#EDE9FE"];
+  dino_query [label="冻结的DINOv2 ViT-B/14\n层3、6、9、12", fillcolor="#EDE9FE"];
+
+  orig_mem [label="原始多层记忆\nM3, M6, M9, M12", fillcolor="#DCFCE7"];
+  diff_mem [label="Multi-Diff记忆\nM3-6, M6-9, M9-12", fillcolor="#FEF3C7", penwidth=2.0, color="#D97706"];
+  orig_nn [label="4路patch 1-NN\nAori = mean(A3,A6,A9,A12)", fillcolor="#DCFCE7"];
+  diff_nn [label="3路差异1-NN\nAΔ = mean(A3-6,A6-9,A9-12)", fillcolor="#FEF3C7", penwidth=2.0, color="#D97706"];
+  fusion [label="异常图融合\nA = 0.7 Aori + 0.3 AΔ", fillcolor="#FFEDD5", penwidth=2.0, color="#EA580C"];
+  image_score [label="图像级评分\n最高1% patch均值", fillcolor="#F3E8FF"];
+  pixel_score [label="像素级定位\n插值至400×400 + Gaussian σ=4", fillcolor="#F3E8FF"];
+  output [label="I-AUROC / I-AP\nP-AUROC / P-AP", fillcolor="#FCE7F3"];
+
+  ref -> aug -> dino_ref;
+  query -> dino_query;
+  dino_ref -> orig_mem;
+  dino_ref -> diff_mem [label="相邻层特征差"];
+  dino_query -> orig_nn;
+  dino_query -> diff_nn [label="相邻层特征差"];
+  orig_mem -> orig_nn;
+  diff_mem -> diff_nn;
+  orig_nn -> fusion;
+  diff_nn -> fusion;
+  fusion -> image_score;
+  fusion -> pixel_score;
+  image_score -> output;
+  pixel_score -> output;
+}

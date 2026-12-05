@@ -1,0 +1,62 @@
+GPU=3, Dataset=visa, K-shot=1, Seed=0, Alpha=0.0
+Config: multi-diff a=0.0, rotate8, direct448, top1p, seed=0, CSFM=False, mode=full, SASMF=False, FD=False, SUBSPACE=False, HRS=False, HRS-beta=0.05
+Class            I-AUROC     I-AP  I-F1max  P-AUROC     P-AP  P-F1max   AU-PRO
+-------------------------------------------------------------------------------------------
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+[DINOv2] model=dinov2_vitb14, blocks=12, layers=[3, 6, 9, 12], patch=14, dim=768
+  [ref] candle: k=1 seed=0 indices=[0:1] of 900 -> ['0000.JPG']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+candle             90.45    91.46    83.67    99.20    31.48    43.20    97.22
+  [ref] capsules: k=1 seed=0 indices=[0:1] of 542 -> ['000.JPG']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+capsules           98.02    98.98    95.00    98.54    47.08    50.51    94.99
+  [ref] cashew: k=1 seed=0 indices=[0:1] of 450 -> ['000.JPG']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+cashew             84.40    91.94    85.32    95.56    47.93    51.89    90.19
+  [ref] chewinggum: k=1 seed=0 indices=[0:1] of 453 -> ['000.JPG']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+chewinggum         98.40    99.35    96.94    99.58    80.75    74.30    93.82
+  [ref] fryum: k=1 seed=0 indices=[0:1] of 450 -> ['000.JPG']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+fryum              92.32    96.52    90.00    95.82    37.61    42.77    91.35
+  [ref] macaroni1: k=1 seed=0 indices=[0:1] of 900 -> ['0000.JPG']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+macaroni1          90.28    89.91    84.40    99.14    16.05    21.64    92.67
+  [ref] macaroni2: k=1 seed=0 indices=[0:1] of 900 -> ['0000.JPG']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+macaroni2          66.11    62.40    71.31    98.52    10.97    17.48    88.74
+  [ref] pcb1: k=1 seed=0 indices=[0:1] of 904 -> ['0000.JPG']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+pcb1               93.90    92.77    90.00    99.34    75.42    73.57    94.18
+  [ref] pcb2: k=1 seed=0 indices=[0:1] of 901 -> ['0000.JPG']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+pcb2               89.20    87.17    81.90    97.26    35.09    47.96    89.37
+  [ref] pcb3: k=1 seed=0 indices=[0:1] of 905 -> ['0000.JPG']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+pcb3               86.80    88.14    79.83    97.07    49.82    54.98    88.83
+  [ref] pcb4: k=1 seed=0 indices=[0:1] of 904 -> ['0000.JPG']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+pcb4               95.22    95.98    91.75    96.03    32.41    39.60    81.18
+  [ref] pipe_fryum: k=1 seed=0 indices=[0:1] of 450 -> ['000.JPG']
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+pipe_fryum         92.00    96.22    88.37    99.07    49.02    56.36    96.78
+
+Mean               89.76    90.90    86.54    97.93    42.80    47.86    91.61 (12/12 classes)
+Done!

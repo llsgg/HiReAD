@@ -1,0 +1,44 @@
+# === Experiment Log ===
+# Model:    dinov2_vits14
+# Config:   full (HRM+HRS), metrics recomputed from npz
+# Mask:     no
+# Dataset:  VisA 1-shot, seed 0 (per-class average)
+# Script:   recompute_metrics.py logs/vits_full_nomask.npz
+# Result:   I-AUROC=88.26 P-AUROC=98.05 P-AP=38.50 P-F1=43.71 AU-PRO=91.16
+# See RESULTS.md for full tables
+# ========================
+
+
+class             ours  official    diff
+candle           89.60     87.78    1.82
+capsules         98.20     98.23   -0.03
+cashew           89.86     78.46   11.40
+chewinggum       98.78     98.26    0.52
+fryum            94.58     95.52   -0.94
+macaroni1        84.28     85.52   -1.24
+macaroni2        56.03     60.13   -4.10
+pcb1             92.93     88.16    4.77
+pcb2             86.08     85.21    0.87
+pcb3             83.18     84.74   -1.56
+pcb4             92.97     86.10    6.87
+pipe_fryum       92.60     88.58    4.02
+MEAN             88.26     86.39    1.87
+
+Per-class pixel metrics:
+class           P-AUROC     P-AP     P-F1   AU-PRO
+candle            99.24    30.45    39.82    97.38
+capsules          98.10    27.09    35.61    93.90
+cashew            97.66    55.21    56.42    90.90
+chewinggum        99.53    77.43    71.78    93.05
+fryum             95.94    37.13    43.49    92.58
+macaroni1         98.95     6.05    11.97    89.83
+macaroni2         98.61     6.56    10.86    88.53
+pcb1              99.30    78.54    74.15    92.89
+pcb2              97.04    24.49    38.40    86.53
+pcb3              96.96    40.99    46.70    86.90
+pcb4              96.12    28.87    38.12    84.12
+pipe_fryum        99.14    49.18    57.15    97.32
+MEAN              98.05    38.50    43.71    91.16
+(global pixel metrics on CPU: OutOfMemoryError)
+
+[global-mixed reference] I-AUROC=83.52  P-AUROC=95.50  AU-PRO=88.99

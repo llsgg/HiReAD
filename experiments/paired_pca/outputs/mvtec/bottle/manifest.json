@@ -1,0 +1,814 @@
+{
+  "dataset": "mvtec",
+  "category": "bottle",
+  "seed": 0,
+  "shot": 1,
+  "backbone": "dinov2_vits14",
+  "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "layers": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "size": 448,
+  "fit_rotations": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+  ],
+  "threshold_rotations": [
+    22.5,
+    67.5,
+    112.5,
+    157.5,
+    202.5,
+    247.5,
+    292.5,
+    337.5
+  ],
+  "channels": [
+    "joint",
+    "separate_sum",
+    "d36",
+    "d69",
+    "d912"
+  ],
+  "normal_q95": [
+    0.15091484785079956,
+    0.19685646891593933,
+    0.045326050370931625,
+    0.07261395454406738,
+    0.0815712958574295
+  ],
+  "normal_q99": [
+    0.19012297689914703,
+    0.24034786224365234,
+    0.060646481812000275,
+    0.09601432085037231,
+    0.09759736061096191
+  ],
+  "reference": "/data2/zhangheyao/test_auro/data/mvtec/bottle/train/good/000.png",
+  "rank": 530,
+  "segment_ranks": [
+    192,
+    209,
+    129
+  ],
+  "joint_variance": 0.9900275094270384,
+  "segment_variance": 0.9766518555067424,
+  "images": [
+    {
+      "key": "0",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/000_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "1",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/001_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "2",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/002_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "3",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/003_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "4",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/004_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "5",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/005_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "6",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/006_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "7",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/007_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "8",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/008_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "9",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/009_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "10",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/010_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "11",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/011_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "12",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/012_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "13",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/013_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "14",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/014_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "15",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/015_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "16",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/016_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "17",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/017_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "18",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/018.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/018_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "19",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_large/019.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_large/019_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "20",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/000_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "21",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/001_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "22",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/002_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "23",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/003_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "24",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/004_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "25",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/005_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "26",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/006_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "27",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/007_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "28",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/008_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "29",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/009_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "30",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/010_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "31",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/011_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "32",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/012_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "33",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/013_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "34",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/014_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "35",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/015_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "36",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/016_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "37",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/017_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "38",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/018.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/018_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "39",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/019.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/019_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "40",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/020.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/020_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "41",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/broken_small/021.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/broken_small/021_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "42",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/000_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "43",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/001_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "44",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/002_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "45",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/003_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "46",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/004_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "47",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/005_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "48",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/006_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "49",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/007_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "50",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/008_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "51",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/009_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "52",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/010_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "53",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/011_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "54",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/012_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "55",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/013_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "56",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/014_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "57",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/015_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "58",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/016_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "59",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/017_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "60",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/018.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/018_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "61",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/019.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/019_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "62",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/contamination/020.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/bottle/ground_truth/contamination/020_mask.png",
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "63",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/000.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "64",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/001.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "65",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/002.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "66",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/003.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "67",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/004.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "68",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/005.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "69",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/006.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "70",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/007.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "71",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/008.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "72",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/009.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "73",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/010.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "74",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/011.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "75",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/012.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "76",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/013.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "77",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/014.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "78",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/015.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "79",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/016.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "80",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/017.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "81",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/018.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    },
+    {
+      "key": "82",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/bottle/test/good/019.png",
+      "mask": null,
+      "original_wh": [
+        900,
+        900
+      ]
+    }
+  ]
+}

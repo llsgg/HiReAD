@@ -1,0 +1,1507 @@
+{
+  "dataset": "visa",
+  "category": "capsules",
+  "seed": 0,
+  "shot": 1,
+  "backbone": "dinov2_vits14",
+  "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "layers": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "size": 448,
+  "fit_rotations": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+  ],
+  "threshold_rotations": [
+    22.5,
+    67.5,
+    112.5,
+    157.5,
+    202.5,
+    247.5,
+    292.5,
+    337.5
+  ],
+  "channels": [
+    "joint",
+    "separate_sum",
+    "d36",
+    "d69",
+    "d912"
+  ],
+  "normal_q95": [
+    0.04408204182982445,
+    0.07800900936126709,
+    0.024629458785057068,
+    0.026605039834976196,
+    0.03528831899166107
+  ],
+  "normal_q99": [
+    0.056762341409921646,
+    0.0976487398147583,
+    0.029509209096431732,
+    0.03345707431435585,
+    0.04746026545763016
+  ],
+  "reference": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/train/good/000.JPG",
+  "rank": 683,
+  "segment_ranks": [
+    265,
+    267,
+    151
+  ],
+  "joint_variance": 0.990044570573247,
+  "segment_variance": 0.9774426271358946,
+  "images": [
+    {
+      "key": "0",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/000.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/000.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "1",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/001.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/001.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "2",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/002.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/002.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "3",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/003.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/003.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "4",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/004.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/004.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "5",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/005.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/005.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "6",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/006.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/006.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "7",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/007.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/007.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "8",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/008.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/008.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "9",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/009.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/009.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "10",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/010.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/010.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "11",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/011.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/011.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "12",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/012.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/012.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "13",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/013.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/013.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "14",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/014.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/014.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "15",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/015.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/015.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "16",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/016.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/016.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "17",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/017.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/017.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "18",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/018.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/018.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "19",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/019.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/019.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "20",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/020.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/020.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "21",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/021.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/021.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "22",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/022.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/022.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "23",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/023.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/023.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "24",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/024.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/024.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "25",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/025.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/025.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "26",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/026.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/026.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "27",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/027.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/027.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "28",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/028.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/028.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "29",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/029.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/029.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "30",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/030.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/030.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "31",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/031.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/031.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "32",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/032.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/032.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "33",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/033.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/033.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "34",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/034.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/034.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "35",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/035.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/035.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "36",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/036.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/036.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "37",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/037.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/037.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "38",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/038.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/038.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "39",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/039.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/039.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "40",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/040.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/040.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "41",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/041.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/041.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "42",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/042.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/042.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "43",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/043.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/043.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "44",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/044.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/044.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "45",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/045.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/045.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "46",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/046.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/046.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "47",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/047.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/047.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "48",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/048.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/048.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "49",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/049.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/049.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "50",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/050.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/050.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "51",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/051.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/051.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "52",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/052.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/052.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "53",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/053.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/053.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "54",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/054.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/054.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "55",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/055.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/055.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "56",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/056.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/056.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "57",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/057.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/057.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "58",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/058.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/058.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "59",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/059.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/059.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "60",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/060.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/060.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "61",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/061.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/061.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "62",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/062.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/062.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "63",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/063.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/063.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "64",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/064.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/064.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "65",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/065.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/065.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "66",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/066.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/066.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "67",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/067.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/067.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "68",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/068.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/068.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "69",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/069.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/069.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "70",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/070.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/070.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "71",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/071.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/071.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "72",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/072.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/072.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "73",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/073.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/073.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "74",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/074.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/074.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "75",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/075.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/075.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "76",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/076.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/076.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "77",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/077.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/077.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "78",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/078.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/078.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "79",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/079.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/079.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "80",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/080.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/080.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "81",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/081.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/081.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "82",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/082.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/082.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "83",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/083.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/083.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "84",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/084.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/084.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "85",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/085.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/085.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "86",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/086.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/086.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "87",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/087.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/087.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "88",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/088.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/088.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "89",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/089.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/089.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "90",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/090.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/090.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "91",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/091.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/091.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "92",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/092.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/092.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "93",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/093.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/093.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "94",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/094.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/094.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "95",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/095.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/095.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "96",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/096.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/096.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "97",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/097.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/097.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "98",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/098.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/098.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "99",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/bad/099.JPG",
+      "mask": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/ground_truth/bad/099.png",
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "100",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/011.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "101",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/013.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "102",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/016.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "103",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/024.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "104",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/026.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "105",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/027.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "106",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/046.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "107",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/062.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "108",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/100.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "109",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/107.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "110",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/152.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "111",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/159.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "112",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/168.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "113",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/170.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "114",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/172.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "115",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/174.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "116",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/178.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "117",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/179.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "118",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/187.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "119",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/196.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "120",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/208.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "121",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/214.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "122",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/215.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "123",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/237.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "124",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/240.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "125",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/261.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "126",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/286.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "127",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/288.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "128",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/294.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "129",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/297.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "130",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/303.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "131",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/306.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "132",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/320.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "133",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/324.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "134",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/333.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "135",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/363.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "136",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/377.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "137",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/394.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "138",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/400.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "139",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/402.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "140",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/417.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "141",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/423.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "142",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/427.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "143",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/457.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "144",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/469.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "145",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/479.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "146",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/483.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "147",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/484.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "148",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/488.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "149",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/490.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "150",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/514.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "151",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/518.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "152",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/520.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "153",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/525.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "154",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/545.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "155",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/552.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "156",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/569.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "157",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/576.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "158",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/580.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "159",
+      "image": "/data2/zhangheyao/test_auro/data/VisA_pytorch/1cls/capsules/test/good/594.JPG",
+      "mask": null,
+      "original_wh": [
+        1500,
+        1000
+      ]
+    }
+  ]
+}

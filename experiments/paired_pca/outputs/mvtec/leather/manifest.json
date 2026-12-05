@@ -1,0 +1,1183 @@
+{
+  "dataset": "mvtec",
+  "category": "leather",
+  "seed": 0,
+  "shot": 1,
+  "backbone": "dinov2_vits14",
+  "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "layers": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "size": 448,
+  "fit_rotations": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+  ],
+  "threshold_rotations": [
+    22.5,
+    67.5,
+    112.5,
+    157.5,
+    202.5,
+    247.5,
+    292.5,
+    337.5
+  ],
+  "channels": [
+    "joint",
+    "separate_sum",
+    "d36",
+    "d69",
+    "d912"
+  ],
+  "normal_q95": [
+    0.07131104171276093,
+    0.10761947184801102,
+    0.018366165459156036,
+    0.03876625373959541,
+    0.05281022936105728
+  ],
+  "normal_q99": [
+    0.09542599320411682,
+    0.14512525498867035,
+    0.022792058065533638,
+    0.05589114874601364,
+    0.07283767312765121
+  ],
+  "reference": "/data2/zhangheyao/test_auro/data/mvtec/leather/train/good/000.png",
+  "rank": 579,
+  "segment_ranks": [
+    251,
+    209,
+    119
+  ],
+  "joint_variance": 0.9900443348372931,
+  "segment_variance": 0.9772013212670365,
+  "images": [
+    {
+      "key": "0",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "1",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "2",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "3",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "4",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "5",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "6",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "7",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "8",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "9",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "10",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "11",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/011_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "12",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/012_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "13",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/013_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "14",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/014_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "15",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/015_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "16",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/016_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "17",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/017_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "18",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/color/018.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/color/018_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "19",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "20",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "21",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "22",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "23",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "24",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "25",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "26",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "27",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "28",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "29",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "30",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/011_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "31",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/012_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "32",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/013_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "33",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/014_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "34",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/015_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "35",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/016_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "36",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/017_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "37",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/cut/018.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/cut/018_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "38",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "39",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "40",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "41",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "42",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "43",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "44",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "45",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "46",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "47",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "48",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "49",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/011_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "50",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/012_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "51",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/013_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "52",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/014_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "53",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/015_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "54",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/fold/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/fold/016_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "55",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "56",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "57",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "58",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "59",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "60",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "61",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "62",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "63",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "64",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "65",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "66",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/011_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "67",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/012_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "68",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/013_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "69",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/014_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "70",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/015_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "71",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/016_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "72",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/017_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "73",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/glue/018.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/glue/018_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "74",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/000.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "75",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/001.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "76",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/002.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "77",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/003.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "78",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/004.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "79",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/005.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "80",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/006.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "81",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/007.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "82",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/008.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "83",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/009.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "84",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/010.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "85",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/011.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "86",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/012.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "87",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/013.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "88",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/014.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "89",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/015.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "90",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/016.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "91",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/017.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "92",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/018.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "93",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/019.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "94",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/020.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "95",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/021.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "96",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/022.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "97",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/023.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "98",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/024.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "99",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/025.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "100",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/026.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "101",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/027.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "102",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/028.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "103",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/029.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "104",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/030.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "105",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/good/031.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "106",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "107",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "108",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "109",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "110",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "111",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "112",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "113",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "114",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "115",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "116",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "117",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/011_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "118",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/012_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "119",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/013_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "120",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/014_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "121",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/015_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "122",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/016_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "123",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/leather/test/poke/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/leather/ground_truth/poke/017_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    }
+  ]
+}

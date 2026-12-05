@@ -1,0 +1,81 @@
+# === Experiment Log ===
+# Model:    dinov2_vitb14
+# Config:   base (L12 kNN only)
+# Mask:     yes
+# Dataset:  VisA 1-shot, seed 0 (per-class average)
+# Script:   ablation.py --config base --model dinov2_vitb14
+# Result:   I-AUROC=88.47 P-AUROC=97.71 P-AP=42.39 P-F1=46.53
+# See RESULTS.md for full tables
+# ========================
+
+nohup: ignoring input
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+[DINOv2] model=dinov2_vitb14, blocks=12, layers=[3, 6, 9, 12], patch=14, dim=768
+[base] model=dinov2_vitb14, alpha=0.0, hrs=False, beta=0.05, bg_mask=True
+
+=== candle ===
+  candle: done (200 imgs)
+
+=== capsules ===
+  capsules: done (160 imgs)
+
+=== cashew ===
+  cashew: done (150 imgs)
+
+=== chewinggum ===
+  chewinggum: done (150 imgs)
+
+=== fryum ===
+  fryum: done (150 imgs)
+
+=== macaroni1 ===
+  macaroni1: done (200 imgs)
+
+=== macaroni2 ===
+  macaroni2: done (200 imgs)
+
+=== pcb1 ===
+  pcb1: done (200 imgs)
+
+=== pcb2 ===
+  pcb2: done (200 imgs)
+
+=== pcb3 ===
+  pcb3: done (201 imgs)
+
+=== pcb4 ===
+  pcb4: done (201 imgs)
+
+=== pipe_fryum ===
+  pipe_fryum: done (150 imgs)
+saved /data2/zhangheyao/AAA/TRY-7/PromptAD dinov2 hrm hrs/logs/admatch_vitb_base.npz
+
+class             ours  official    diff
+candle           89.95     87.78    2.17
+capsules         97.72     98.23   -0.51
+cashew           71.30     78.46   -7.16
+chewinggum       98.56     98.26    0.30
+fryum            93.14     95.52   -2.38
+macaroni1        88.99     85.52    3.47
+macaroni2        78.06     60.13   17.93
+pcb1             89.56     88.16    1.40
+pcb2             90.95     85.21    5.74
+pcb3             83.80     84.74   -0.94
+pcb4             96.14     86.10   10.04
+pipe_fryum       83.50     88.58   -5.08
+MEAN             88.47     86.39    2.08
+Traceback (most recent call last):
+  File "/data2/zhangheyao/AAA/TRY-7/PromptAD dinov2 hrm hrs/quick_vits_admatch.py", line 432, in <module>
+    main()
+  File "/data2/zhangheyao/AAA/TRY-7/PromptAD dinov2 hrm hrs/quick_vits_admatch.py", line 420, in main
+    pr = metric_cal_pix_gpu(maps_cls, gts_cls)
+  File "/data2/zhangheyao/AAA/TRY-7/PromptAD dinov2 hrm hrs/utils/metrics_gpu.py", line 146, in metric_cal_pix_gpu
+    ap, f1 = ap_f1_gpu(gt_flat, score_flat, device)
+  File "/data2/zhangheyao/AAA/TRY-7/PromptAD dinov2 hrm hrs/utils/metrics_gpu.py", line 62, in ap_f1_gpu
+    f1 = torch.where(denom > 0, 2 * precision * recall / denom.clamp_min(1e-12),
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 160.00 MiB. GPU 0 has a total capacity of 23.69 GiB of which 64.94 MiB is free. Including non-PyTorch memory, this process has 3.04 GiB memory in use. Process 3063129 has 2.71 GiB memory in use. Process 3066483 has 17.86 GiB memory in use. Of the allocated memory 2.56 GiB is allocated by PyTorch, and 188.65 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

@@ -1,0 +1,74 @@
+GPU=2, Dataset=mvtec, K-shot=4, Seed=0, Alpha=0.5
+Config: multi-diff a=0.5, rotate8, direct448, top1p, seed=0, CSFM=False, mode=full, SASMF=False, FD=False, SUBSPACE=False, HRS=False, HRS-beta=0.01
+Class            I-AUROC     I-AP  I-F1max  P-AUROC     P-AP  P-F1max   AU-PRO
+-------------------------------------------------------------------------------------------
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+[DINOv2] model=dinov2_vitb14, blocks=12, layers=[3, 6, 9, 12], patch=14, dim=768
+  [ref] bottle: k=4 seed=0 indices=[0:4] of 209 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+bottle            100.00   100.00   100.00    99.13    88.09    82.39    97.81
+  [ref] cable: k=4 seed=0 indices=[0:4] of 224 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+cable              95.39    97.66    93.26    96.23    67.70    68.95    91.68
+  [ref] capsule: k=4 seed=0 indices=[0:4] of 219 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+capsule            94.38    98.76    94.44    98.52    53.12    51.99    96.06
+  [ref] carpet: k=4 seed=0 indices=[0:4] of 280 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+carpet            100.00   100.00   100.00    99.56    75.10    71.95    98.74
+  [ref] grid: k=4 seed=0 indices=[0:4] of 264 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+grid              100.00   100.00   100.00    99.53    55.53    56.72    97.68
+  [ref] hazelnut: k=4 seed=0 indices=[0:4] of 391 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+hazelnut          100.00   100.00   100.00    99.59    79.96    77.62    98.17
+  [ref] leather: k=4 seed=0 indices=[0:4] of 245 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+leather           100.00   100.00   100.00    99.49    52.56    51.44    99.02
+  [ref] metal_nut: k=4 seed=0 indices=[0:4] of 220 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+metal_nut         100.00   100.00   100.00    96.98    80.72    82.61    95.78
+  [ref] pill: k=4 seed=0 indices=[0:4] of 267 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+pill               96.94    99.44    96.48    94.13    61.74    62.27    96.56
+  [ref] screw: k=4 seed=0 indices=[0:4] of 320 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+screw              93.50    97.92    92.31    98.85    54.68    53.76    95.53
+  [ref] tile: k=4 seed=0 indices=[0:4] of 230 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+tile              100.00   100.00   100.00    97.83    69.15    74.58    94.35
+  [ref] toothbrush: k=4 seed=0 indices=[0:4] of 60 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+toothbrush         97.22    99.08    96.55    98.93    55.85    60.86    95.26
+  [ref] transistor: k=4 seed=0 indices=[0:4] of 213 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+transistor         97.12    95.51    91.76    90.98    46.79    47.49    74.09
+  [ref] wood: k=4 seed=0 indices=[0:4] of 247 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+wood               99.74    99.92    98.36    96.88    73.25    68.88    96.64
+  [ref] zipper: k=4 seed=0 indices=[0:4] of 240 -> ['000.png', '001.png', '002.png', '003.png']
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 32 images (4 original + 28 augmented, mode=rotate8)
+zipper             99.82    99.95    99.15    97.20    60.80    58.02    92.99
+
+Mean               98.27    99.22    97.49    97.59    65.00    64.64    94.69 (15/15 classes)
+Done!

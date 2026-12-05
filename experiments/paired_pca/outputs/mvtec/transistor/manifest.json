@@ -1,0 +1,967 @@
+{
+  "dataset": "mvtec",
+  "category": "transistor",
+  "seed": 0,
+  "shot": 1,
+  "backbone": "dinov2_vits14",
+  "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "layers": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "size": 448,
+  "fit_rotations": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+  ],
+  "threshold_rotations": [
+    22.5,
+    67.5,
+    112.5,
+    157.5,
+    202.5,
+    247.5,
+    292.5,
+    337.5
+  ],
+  "channels": [
+    "joint",
+    "separate_sum",
+    "d36",
+    "d69",
+    "d912"
+  ],
+  "normal_q95": [
+    0.06768209487199783,
+    0.11353930830955505,
+    0.03693680837750435,
+    0.034449413418769836,
+    0.049346718937158585
+  ],
+  "normal_q99": [
+    0.07912970334291458,
+    0.1309930831193924,
+    0.04498545080423355,
+    0.041797056794166565,
+    0.059442706406116486
+  ],
+  "reference": "/data2/zhangheyao/test_auro/data/mvtec/transistor/train/good/000.png",
+  "rank": 705,
+  "segment_ranks": [
+    250,
+    275,
+    180
+  ],
+  "joint_variance": 0.9900500067046529,
+  "segment_variance": 0.9756463395669325,
+  "images": [
+    {
+      "key": "0",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/bent_lead/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/bent_lead/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "1",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/bent_lead/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/bent_lead/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "2",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/bent_lead/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/bent_lead/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "3",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/bent_lead/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/bent_lead/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "4",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/bent_lead/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/bent_lead/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "5",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/bent_lead/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/bent_lead/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "6",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/bent_lead/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/bent_lead/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "7",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/bent_lead/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/bent_lead/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "8",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/bent_lead/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/bent_lead/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "9",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/bent_lead/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/bent_lead/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "10",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/cut_lead/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/cut_lead/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "11",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/cut_lead/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/cut_lead/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "12",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/cut_lead/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/cut_lead/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "13",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/cut_lead/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/cut_lead/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "14",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/cut_lead/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/cut_lead/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "15",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/cut_lead/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/cut_lead/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "16",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/cut_lead/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/cut_lead/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "17",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/cut_lead/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/cut_lead/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "18",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/cut_lead/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/cut_lead/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "19",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/cut_lead/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/cut_lead/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "20",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/damaged_case/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/damaged_case/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "21",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/damaged_case/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/damaged_case/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "22",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/damaged_case/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/damaged_case/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "23",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/damaged_case/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/damaged_case/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "24",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/damaged_case/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/damaged_case/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "25",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/damaged_case/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/damaged_case/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "26",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/damaged_case/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/damaged_case/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "27",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/damaged_case/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/damaged_case/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "28",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/damaged_case/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/damaged_case/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "29",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/damaged_case/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/damaged_case/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "30",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/000.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "31",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/001.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "32",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/002.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "33",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/003.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "34",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/004.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "35",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/005.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "36",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/006.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "37",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/007.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "38",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/008.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "39",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/009.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "40",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/010.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "41",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/011.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "42",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/012.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "43",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/013.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "44",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/014.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "45",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/015.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "46",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/016.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "47",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/017.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "48",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/018.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "49",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/019.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "50",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/020.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "51",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/021.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "52",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/022.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "53",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/023.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "54",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/024.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "55",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/025.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "56",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/026.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "57",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/027.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "58",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/028.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "59",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/029.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "60",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/030.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "61",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/031.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "62",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/032.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "63",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/033.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "64",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/034.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "65",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/035.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "66",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/036.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "67",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/037.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "68",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/038.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "69",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/039.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "70",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/040.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "71",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/041.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "72",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/042.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "73",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/043.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "74",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/044.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "75",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/045.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "76",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/046.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "77",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/047.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "78",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/048.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "79",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/049.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "80",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/050.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "81",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/051.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "82",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/052.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "83",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/053.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "84",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/054.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "85",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/055.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "86",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/056.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "87",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/057.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "88",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/058.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "89",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/good/059.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "90",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/misplaced/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/misplaced/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "91",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/misplaced/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/misplaced/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "92",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/misplaced/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/misplaced/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "93",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/misplaced/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/misplaced/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "94",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/misplaced/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/misplaced/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "95",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/misplaced/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/misplaced/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "96",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/misplaced/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/misplaced/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "97",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/misplaced/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/misplaced/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "98",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/misplaced/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/misplaced/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "99",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/transistor/test/misplaced/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/transistor/ground_truth/misplaced/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    }
+  ]
+}

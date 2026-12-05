@@ -1,0 +1,778 @@
+{
+  "dataset": "mvtec",
+  "category": "wood",
+  "seed": 0,
+  "shot": 1,
+  "backbone": "dinov2_vits14",
+  "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "layers": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "size": 448,
+  "fit_rotations": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+  ],
+  "threshold_rotations": [
+    22.5,
+    67.5,
+    112.5,
+    157.5,
+    202.5,
+    247.5,
+    292.5,
+    337.5
+  ],
+  "channels": [
+    "joint",
+    "separate_sum",
+    "d36",
+    "d69",
+    "d912"
+  ],
+  "normal_q95": [
+    0.08957016468048096,
+    0.12401006370782852,
+    0.03436809033155441,
+    0.038815177977085114,
+    0.060315098613500595
+  ],
+  "normal_q99": [
+    0.10036948323249817,
+    0.13690651953220367,
+    0.038695741444826126,
+    0.04505990818142891,
+    0.07185841351747513
+  ],
+  "reference": "/data2/zhangheyao/test_auro/data/mvtec/wood/train/good/000.png",
+  "rank": 616,
+  "segment_ranks": [
+    254,
+    234,
+    128
+  ],
+  "joint_variance": 0.9900335375393057,
+  "segment_variance": 0.9766265725026675,
+  "images": [
+    {
+      "key": "0",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/color/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/color/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "1",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/color/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/color/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "2",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/color/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/color/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "3",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/color/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/color/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "4",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/color/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/color/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "5",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/color/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/color/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "6",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/color/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/color/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "7",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/color/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/color/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "8",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/combined/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/combined/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "9",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/combined/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/combined/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "10",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/combined/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/combined/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "11",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/combined/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/combined/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "12",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/combined/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/combined/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "13",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/combined/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/combined/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "14",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/combined/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/combined/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "15",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/combined/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/combined/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "16",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/combined/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/combined/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "17",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/combined/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/combined/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "18",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/combined/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/combined/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "19",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/000.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "20",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/001.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "21",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/002.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "22",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/003.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "23",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/004.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "24",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/005.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "25",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/006.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "26",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/007.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "27",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/008.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "28",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/009.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "29",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/010.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "30",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/011.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "31",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/012.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "32",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/013.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "33",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/014.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "34",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/015.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "35",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/016.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "36",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/017.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "37",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/good/018.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "38",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/hole/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/hole/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "39",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/hole/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/hole/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "40",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/hole/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/hole/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "41",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/hole/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/hole/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "42",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/hole/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/hole/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "43",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/hole/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/hole/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "44",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/hole/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/hole/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "45",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/hole/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/hole/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "46",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/hole/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/hole/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "47",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/hole/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/hole/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "48",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/liquid/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/liquid/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "49",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/liquid/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/liquid/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "50",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/liquid/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/liquid/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "51",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/liquid/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/liquid/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "52",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/liquid/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/liquid/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "53",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/liquid/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/liquid/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "54",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/liquid/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/liquid/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "55",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/liquid/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/liquid/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "56",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/liquid/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/liquid/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "57",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/liquid/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/liquid/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "58",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "59",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "60",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "61",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "62",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "63",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "64",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "65",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "66",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "67",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "68",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "69",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/011_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "70",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/012_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "71",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/013_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "72",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/014_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "73",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/015_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "74",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/016_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "75",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/017_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "76",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/018.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/018_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "77",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/019.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/019_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "78",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/wood/test/scratch/020.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/wood/ground_truth/scratch/020_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    }
+  ]
+}

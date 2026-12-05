@@ -1,0 +1,445 @@
+{
+  "dataset": "mvtec",
+  "category": "toothbrush",
+  "seed": 0,
+  "shot": 1,
+  "backbone": "dinov2_vits14",
+  "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "layers": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "size": 448,
+  "fit_rotations": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+  ],
+  "threshold_rotations": [
+    22.5,
+    67.5,
+    112.5,
+    157.5,
+    202.5,
+    247.5,
+    292.5,
+    337.5
+  ],
+  "channels": [
+    "joint",
+    "separate_sum",
+    "d36",
+    "d69",
+    "d912"
+  ],
+  "normal_q95": [
+    0.08364661782979965,
+    0.12848898768424988,
+    0.03740251436829567,
+    0.03765960410237312,
+    0.061274006962776184
+  ],
+  "normal_q99": [
+    0.10898592323064804,
+    0.15674977004528046,
+    0.04486138001084328,
+    0.04853421449661255,
+    0.0830349549651146
+  ],
+  "reference": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/train/good/000.png",
+  "rank": 665,
+  "segment_ranks": [
+    231,
+    262,
+    172
+  ],
+  "joint_variance": 0.9900473988639732,
+  "segment_variance": 0.9766503966972973,
+  "images": [
+    {
+      "key": "0",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "1",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "2",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "3",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "4",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "5",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "6",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "7",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "8",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "9",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "10",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "11",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/011_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "12",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/012_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "13",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/013_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "14",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/014_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "15",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/015_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "16",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/016_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "17",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/017_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "18",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/018.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/018_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "19",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/019.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/019_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "20",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/020.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/020_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "21",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/021.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/021_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "22",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/022.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/022_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "23",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/023.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/023_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "24",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/024.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/024_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "25",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/025.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/025_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "26",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/026.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/026_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "27",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/027.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/027_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "28",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/028.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/028_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "29",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/defective/029.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/ground_truth/defective/029_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "30",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/good/000.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "31",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/good/001.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "32",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/good/002.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "33",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/good/003.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "34",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/good/004.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "35",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/good/005.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "36",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/good/006.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "37",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/good/007.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "38",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/good/008.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "39",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/good/009.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "40",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/good/010.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "41",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/toothbrush/test/good/011.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    }
+  ]
+}

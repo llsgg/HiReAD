@@ -1,0 +1,87 @@
+# === Experiment Log ===
+# Model:    dinov2_vitb14
+# Config:   base (L12 kNN only)
+# Mask:     no
+# Dataset:  VisA 1-shot, seed 0 (per-class average)
+# Script:   ablation.py --config base --model dinov2_vitb14 --no-mask
+# Result:   I-AUROC=83.34 P-AUROC=95.98 P-AP=32.29 P-F1=37.23
+# See RESULTS.md for full tables
+# ========================
+
+nohup: ignoring input
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+[DINOv2] model=dinov2_vitb14, blocks=12, layers=[3, 6, 9, 12], patch=14, dim=768
+[base] model=dinov2_vitb14, alpha=0.0, hrs=False, beta=0.05, bg_mask=False
+
+=== candle ===
+  candle: done (200 imgs)
+
+=== capsules ===
+  capsules: done (160 imgs)
+
+=== cashew ===
+  cashew: done (150 imgs)
+
+=== chewinggum ===
+  chewinggum: done (150 imgs)
+
+=== fryum ===
+  fryum: done (150 imgs)
+
+=== macaroni1 ===
+  macaroni1: done (200 imgs)
+
+=== macaroni2 ===
+  macaroni2: done (200 imgs)
+
+=== pcb1 ===
+  pcb1: done (200 imgs)
+
+=== pcb2 ===
+  pcb2: done (200 imgs)
+
+=== pcb3 ===
+  pcb3: done (201 imgs)
+
+=== pcb4 ===
+  pcb4: done (201 imgs)
+
+=== pipe_fryum ===
+  pipe_fryum: done (150 imgs)
+saved /data2/zhangheyao/AAA/TRY-7/PromptAD dinov2 hrm hrs/logs/admatch_vitb_base_nomask.npz
+
+class             ours  official    diff
+candle           90.24     87.78    2.46
+capsules         94.73     98.23   -3.50
+cashew           72.32     78.46   -6.14
+chewinggum       98.60     98.26    0.34
+fryum            86.40     95.52   -9.12
+macaroni1        79.60     85.52   -5.92
+macaroni2        66.73     60.13    6.60
+pcb1             85.19     88.16   -2.97
+pcb2             81.49     85.21   -3.72
+pcb3             77.03     84.74   -7.71
+pcb4             84.36     86.10   -1.74
+pipe_fryum       83.40     88.58   -5.18
+MEAN             83.34     86.39   -3.05
+
+Per-class pixel metrics:
+class           P-AUROC     P-AP     P-F1
+candle            98.02    34.34    40.14
+capsules          96.63    24.86    31.44
+cashew            98.50    49.62    48.96
+chewinggum        99.42    78.88    72.04
+fryum             87.13    19.08    23.65
+macaroni1         95.76    11.08    20.07
+macaroni2         97.23     9.55    17.90
+pcb1              98.80    73.89    72.59
+pcb2              94.35    13.07    24.50
+pcb3              95.27    15.15    23.66
+pcb4              92.18    17.81    24.37
+pipe_fryum        98.47    40.15    47.40
+MEAN              95.98    32.29    37.23

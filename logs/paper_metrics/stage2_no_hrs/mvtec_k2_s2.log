@@ -1,0 +1,74 @@
+GPU=1, Dataset=mvtec, K-shot=2, Seed=2, Alpha=0.5
+Config: multi-diff a=0.5, rotate8, direct448, top1p, seed=2, CSFM=False, mode=full, SASMF=False, FD=False, SUBSPACE=False, HRS=False, HRS-beta=0.01
+Class            I-AUROC     I-AP  I-F1max  P-AUROC     P-AP  P-F1max   AU-PRO
+-------------------------------------------------------------------------------------------
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+[DINOv2] model=dinov2_vitb14, blocks=12, layers=[3, 6, 9, 12], patch=14, dim=768
+  [ref] bottle: k=2 seed=2 indices=[2:4] of 209 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+bottle            100.00   100.00   100.00    99.02    87.50    81.68    97.71
+  [ref] cable: k=2 seed=2 indices=[2:4] of 224 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+cable              94.62    97.18    91.53    96.36    67.60    68.20    91.65
+  [ref] capsule: k=2 seed=2 indices=[2:4] of 219 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+capsule            93.94    98.70    94.44    98.26    49.64    49.08    95.28
+  [ref] carpet: k=2 seed=2 indices=[2:4] of 280 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+carpet            100.00   100.00   100.00    99.56    74.72    71.92    98.73
+  [ref] grid: k=2 seed=2 indices=[2:4] of 264 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+grid               99.92    99.97    99.13    99.52    55.45    56.45    97.60
+  [ref] hazelnut: k=2 seed=2 indices=[2:4] of 391 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+hazelnut          100.00   100.00   100.00    99.52    77.17    76.13    98.17
+  [ref] leather: k=2 seed=2 indices=[2:4] of 245 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+leather           100.00   100.00   100.00    99.49    53.01    51.76    99.03
+  [ref] metal_nut: k=2 seed=2 indices=[2:4] of 220 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+metal_nut         100.00   100.00   100.00    96.84    80.09    81.59    95.64
+  [ref] pill: k=2 seed=2 indices=[2:4] of 267 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+pill               95.39    99.17    95.17    94.08    60.38    61.00    96.28
+  [ref] screw: k=2 seed=2 indices=[2:4] of 320 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+screw              90.69    97.04    90.00    98.86    52.69    52.31    94.45
+  [ref] tile: k=2 seed=2 indices=[2:4] of 230 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+tile              100.00   100.00   100.00    97.82    69.16    74.60    94.40
+  [ref] toothbrush: k=2 seed=2 indices=[2:4] of 60 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+toothbrush         96.94    98.99    96.55    98.82    53.90    58.55    95.31
+  [ref] transistor: k=2 seed=2 indices=[2:4] of 213 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+transistor         94.50    92.16    85.39    89.68    43.21    44.66    71.91
+  [ref] wood: k=2 seed=2 indices=[2:4] of 247 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+wood               99.82    99.95    99.16    96.84    73.06    68.74    96.72
+  [ref] zipper: k=2 seed=2 indices=[2:4] of 240 -> ['002.png', '003.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+zipper             99.74    99.93    99.16    97.11    60.28    57.40    92.83
+
+Mean               97.70    98.87    96.70    97.45    63.86    63.60    94.38 (15/15 classes)
+Done!

@@ -1,0 +1,1426 @@
+{
+  "dataset": "mvtec",
+  "category": "zipper",
+  "seed": 0,
+  "shot": 1,
+  "backbone": "dinov2_vits14",
+  "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "layers": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "size": 448,
+  "fit_rotations": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+  ],
+  "threshold_rotations": [
+    22.5,
+    67.5,
+    112.5,
+    157.5,
+    202.5,
+    247.5,
+    292.5,
+    337.5
+  ],
+  "channels": [
+    "joint",
+    "separate_sum",
+    "d36",
+    "d69",
+    "d912"
+  ],
+  "normal_q95": [
+    0.1273781955242157,
+    0.17561449110507965,
+    0.04247675836086273,
+    0.05801285430788994,
+    0.08378375321626663
+  ],
+  "normal_q99": [
+    0.15386071801185608,
+    0.21128839254379272,
+    0.054335735738277435,
+    0.07309199869632721,
+    0.09752779453992844
+  ],
+  "reference": "/data2/zhangheyao/test_auro/data/mvtec/zipper/train/good/000.png",
+  "rank": 560,
+  "segment_ranks": [
+    210,
+    211,
+    139
+  ],
+  "joint_variance": 0.9900265674308657,
+  "segment_variance": 0.9763373071443627,
+  "images": [
+    {
+      "key": "0",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "1",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "2",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "3",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "4",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "5",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "6",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "7",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "8",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "9",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "10",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "11",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/011_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "12",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/012_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "13",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/013_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "14",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/014_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "15",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/015_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "16",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/016_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "17",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/017_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "18",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/broken_teeth/018.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/broken_teeth/018_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "19",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "20",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "21",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "22",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "23",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "24",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "25",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "26",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "27",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "28",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "29",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "30",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/011_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "31",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/012_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "32",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/013_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "33",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/014_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "34",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/combined/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/combined/015_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "35",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "36",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "37",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "38",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "39",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "40",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "41",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "42",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "43",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "44",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "45",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "46",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/011_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "47",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/012_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "48",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/013_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "49",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/014_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "50",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/015_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "51",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_border/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_border/016_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "52",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "53",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "54",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "55",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "56",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "57",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "58",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "59",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "60",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "61",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "62",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "63",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/011_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "64",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/012_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "65",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/013_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "66",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/014_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "67",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/fabric_interior/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/fabric_interior/015_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "68",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/000.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "69",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/001.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "70",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/002.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "71",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/003.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "72",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/004.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "73",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/005.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "74",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/006.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "75",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/007.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "76",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/008.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "77",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/009.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "78",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/010.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "79",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/011.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "80",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/012.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "81",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/013.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "82",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/014.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "83",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/015.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "84",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/016.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "85",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/017.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "86",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/018.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "87",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/019.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "88",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/020.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "89",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/021.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "90",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/022.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "91",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/023.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "92",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/024.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "93",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/025.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "94",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/026.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "95",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/027.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "96",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/028.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "97",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/029.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "98",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/030.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "99",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/good/031.png",
+      "mask": null,
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "100",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "101",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "102",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "103",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "104",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "105",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "106",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "107",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "108",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "109",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "110",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "111",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/011_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "112",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/012_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "113",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/013_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "114",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/014_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "115",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/015_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "116",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/rough/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/rough/016_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "117",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "118",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "119",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "120",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "121",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "122",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "123",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "124",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "125",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "126",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "127",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "128",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/011_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "129",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/012_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "130",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/013_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "131",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/014_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "132",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/015_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "133",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/016.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/016_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "134",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/split_teeth/017.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/split_teeth/017_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "135",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/000.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/000_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "136",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/001.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/001_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "137",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/002.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/002_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "138",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/003.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/003_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "139",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/004.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/004_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "140",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/005.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/005_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "141",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/006.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/006_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "142",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/007.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/007_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "143",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/008.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/008_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "144",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/009.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/009_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "145",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/010.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/010_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "146",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/011.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/011_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "147",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/012.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/012_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "148",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/013.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/013_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "149",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/014.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/014_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "key": "150",
+      "image": "/data2/zhangheyao/test_auro/data/mvtec/zipper/test/squeezed_teeth/015.png",
+      "mask": "/data2/zhangheyao/test_auro/data/mvtec/zipper/ground_truth/squeezed_teeth/015_mask.png",
+      "original_wh": [
+        1024,
+        1024
+      ]
+    }
+  ]
+}

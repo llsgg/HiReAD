@@ -1,0 +1,99 @@
+# === Experiment Log ===
+# Model:    dinov2_vitb14
+# Config:   full (HRM α=0.5 + HRS β=0.05 scale-matched)
+# Mask:     yes
+# Dataset:  VisA 1-shot, seed 0 (per-class average)
+# Script:   ablation.py --config full --model dinov2_vitb14
+# Result:   I-AUROC=92.26 P-AUROC=98.01 P-AP=48.16 P-F1=52.38
+# See RESULTS.md for full tables
+# ========================
+
+nohup: ignoring input
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+[DINOv2] model=dinov2_vitb14, blocks=12, layers=[3, 6, 9, 12], patch=14, dim=768
+[full] model=dinov2_vitb14, alpha=0.5, hrs=True, beta=0.05, bg_mask=True
+
+=== candle ===
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+  candle: done (200 imgs)
+
+=== capsules ===
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+  capsules: done (160 imgs)
+
+=== cashew ===
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+  cashew: done (150 imgs)
+
+=== chewinggum ===
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+  chewinggum: done (150 imgs)
+
+=== fryum ===
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+  fryum: done (150 imgs)
+
+=== macaroni1 ===
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+  macaroni1: done (200 imgs)
+
+=== macaroni2 ===
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+  macaroni2: done (200 imgs)
+
+=== pcb1 ===
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+  pcb1: done (200 imgs)
+
+=== pcb2 ===
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+  pcb2: done (200 imgs)
+
+=== pcb3 ===
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+  pcb3: done (201 imgs)
+
+=== pcb4 ===
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+  pcb4: done (201 imgs)
+
+=== pipe_fryum ===
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+  pipe_fryum: done (150 imgs)
+saved /data2/zhangheyao/AAA/TRY-7/PromptAD dinov2 hrm hrs/logs/admatch_vitb_full.npz
+
+class             ours  official    diff
+candle           88.26     87.78    0.48
+capsules         99.63     98.23    1.40
+cashew           87.98     78.46    9.52
+chewinggum       98.92     98.26    0.66
+fryum            95.96     95.52    0.44
+macaroni1        92.97     85.52    7.45
+macaroni2        71.74     60.13   11.61
+pcb1             98.53     88.16   10.37
+pcb2             95.11     85.21    9.90
+pcb3             90.77     84.74    6.03
+pcb4             96.06     86.10    9.96
+pipe_fryum       91.20     88.58    2.62
+MEAN             92.26     86.39    5.87
+
+Per-class pixel metrics:
+class           P-AUROC     P-AP     P-F1
+candle            97.98    32.44    44.03
+capsules          95.47    50.43    55.61
+cashew            99.28    60.40    60.10
+chewinggum        99.72    81.77    74.76
+fryum             97.40    44.60    50.21
+macaroni1         99.78    32.11    36.59
+macaroni2         99.29    17.88    24.81
+pcb1              99.22    82.22    77.89
+pcb2              96.53    39.40    48.91
+pcb3              95.99    51.49    57.22
+pcb4              96.35    37.60    42.98
+pipe_fryum        99.06    47.59    55.40
+MEAN              98.01    48.16    52.38

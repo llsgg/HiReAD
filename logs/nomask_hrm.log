@@ -1,0 +1,65 @@
+# === Experiment Log ===
+# Model:    dinov2_vits14
+# Config:   hrm (HRM α=0.5, no HRS)
+# Mask:     no
+# Dataset:  VisA 1-shot, seed 0 (per-class average)
+# Script:   ablation.py --config hrm --model dinov2_vits14 --no-mask
+# Result:   I-AUROC=88.26 P-AUROC=98.05 P-AP=38.50 P-F1=43.71 AU-PRO=91.16
+# See RESULTS.md for full tables
+# ========================
+
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+[DINOv2] model=dinov2_vits14, blocks=12, layers=[3, 6, 9, 12], patch=14, dim=384
+[hrm] model=dinov2_vits14, alpha=0.5, hrs=False, beta=0.05, bg_mask=False
+
+=== candle ===
+  candle: done (200 imgs)
+
+=== capsules ===
+  capsules: done (160 imgs)
+
+=== cashew ===
+  cashew: done (150 imgs)
+
+=== chewinggum ===
+  chewinggum: done (150 imgs)
+
+=== fryum ===
+  fryum: done (150 imgs)
+
+=== macaroni1 ===
+  macaroni1: done (200 imgs)
+
+=== macaroni2 ===
+  macaroni2: done (200 imgs)
+
+=== pcb1 ===
+  pcb1: done (200 imgs)
+
+=== pcb2 ===
+  pcb2: done (200 imgs)
+
+=== pcb3 ===
+  pcb3: done (201 imgs)
+
+=== pcb4 ===
+  pcb4: done (201 imgs)
+
+=== pipe_fryum ===
+  pipe_fryum: done (150 imgs)
+saved /data2/zhangheyao/AAA/TRY-7/PromptAD dinov2 hrm hrs/logs/admatch_hrm_nomask.npz
+Traceback (most recent call last):
+  File "/data2/zhangheyao/AAA/TRY-7/PromptAD dinov2 hrm hrs/quick_vits_admatch.py", line 440, in <module>
+    main()
+  File "/data2/zhangheyao/AAA/TRY-7/PromptAD dinov2 hrm hrs/quick_vits_admatch.py", line 394, in main
+    pix_result = metric_cal_pix_gpu(np.array(all_maps), all_gts)
+  File "/data2/zhangheyao/AAA/TRY-7/PromptAD dinov2 hrm hrs/utils/metrics_gpu.py", line 142, in metric_cal_pix_gpu
+    p_roc = roc_auc_gpu(gt_flat, score_flat, device) * 100
+  File "/data2/zhangheyao/AAA/TRY-7/PromptAD dinov2 hrm hrs/utils/metrics_gpu.py", line 29, in roc_auc_gpu
+    neg_sorted = neg.sort().values
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.56 GiB. GPU 0 has a total capacity of 23.69 GiB of which 1.23 GiB is free. Process 3073024 has 11.27 GiB memory in use. Including non-PyTorch memory, this process has 11.18 GiB memory in use. Of the allocated memory 10.82 GiB is allocated by PyTorch, and 54.47 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

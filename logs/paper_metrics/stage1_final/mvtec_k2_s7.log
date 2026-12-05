@@ -1,0 +1,119 @@
+GPU=1, Dataset=mvtec, K-shot=2, Seed=7, Alpha=0.5
+Config: multi-diff a=0.5, rotate8, direct448, top1p, seed=7, CSFM=False, mode=full, SASMF=False, FD=False, SUBSPACE=False, HRS=True, HRS-beta=0.01
+Class            I-AUROC     I-AP  I-F1max  P-AUROC     P-AP  P-F1max   AU-PRO
+-------------------------------------------------------------------------------------------
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+[DINOv2] model=dinov2_vitb14, blocks=12, layers=[3, 6, 9, 12], patch=14, dim=768
+  [ref] bottle: k=2 seed=7 indices=[7:9] of 209 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] bottle: rank=1072/2304, retained=0.99001, baseline median=0.054822, tail_scale=0.134216
+bottle            100.00   100.00   100.00    99.10    87.82    82.07    97.74
+  [ref] cable: k=2 seed=7 indices=[7:9] of 224 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] cable: rank=1403/2304, retained=0.99001, baseline median=0.100541, tail_scale=0.096158
+cable              96.55    98.22    93.79    96.34    65.96    67.19    91.72
+  [ref] capsule: k=2 seed=7 indices=[7:9] of 219 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] capsule: rank=1225/2304, retained=0.99001, baseline median=0.106949, tail_scale=0.104723
+capsule            95.17    98.91    95.50    98.54    53.54    52.80    96.03
+  [ref] carpet: k=2 seed=7 indices=[7:9] of 280 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] carpet: rank=1242/2304, retained=0.99000, baseline median=0.118707, tail_scale=0.047753
+carpet            100.00   100.00   100.00    99.54    73.58    71.15    98.64
+  [ref] grid: k=2 seed=7 indices=[7:9] of 264 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] grid: rank=1139/2304, retained=0.99002, baseline median=0.102638, tail_scale=0.124305
+grid              100.00   100.00   100.00    99.57    57.30    58.22    98.01
+  [ref] hazelnut: k=2 seed=7 indices=[7:9] of 391 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] hazelnut: rank=1256/2304, retained=0.99000, baseline median=0.079506, tail_scale=0.104869
+hazelnut          100.00   100.00   100.00    99.52    76.56    76.36    98.04
+  [ref] leather: k=2 seed=7 indices=[7:9] of 245 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] leather: rank=1188/2304, retained=0.99000, baseline median=0.082007, tail_scale=0.111451
+leather           100.00   100.00   100.00    99.46    51.48    50.32    99.04
+  [ref] metal_nut: k=2 seed=7 indices=[7:9] of 220 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] metal_nut: rank=1273/2304, retained=0.99001, baseline median=0.069940, tail_scale=0.142478
+metal_nut         100.00   100.00   100.00    96.43    77.98    79.53    95.19
+  [ref] pill: k=2 seed=7 indices=[7:9] of 267 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] pill: rank=1227/2304, retained=0.99001, baseline median=0.091844, tail_scale=0.123230
+pill               97.85    99.61    96.77    94.86    65.16    63.82    97.29
+  [ref] screw: k=2 seed=7 indices=[7:9] of 320 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] screw: rank=1222/2304, retained=0.99002, baseline median=0.087793, tail_scale=0.119483
+screw              87.87    95.73    90.27    99.04    53.09    53.64    95.90
+  [ref] tile: k=2 seed=7 indices=[7:9] of 230 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] tile: rank=1288/2304, retained=0.99002, baseline median=0.083231, tail_scale=0.062255
+tile              100.00   100.00   100.00    97.74    68.10    74.32    94.22
+  [ref] toothbrush: k=2 seed=7 indices=[7:9] of 60 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] toothbrush: rank=1317/2304, retained=0.99001, baseline median=0.098292, tail_scale=0.125516
+toothbrush         98.06    99.31    96.55    99.00    57.20    62.96    95.49
+  [ref] transistor: k=2 seed=7 indices=[7:9] of 213 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] transistor: rank=1389/2304, retained=0.99002, baseline median=0.124802, tail_scale=0.084396
+transistor         90.62    86.20    82.11    88.42    38.27    41.19    70.21
+  [ref] wood: k=2 seed=7 indices=[7:9] of 247 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] wood: rank=1315/2304, retained=0.99002, baseline median=0.144085, tail_scale=0.051419
+wood               99.65    99.89    99.17    97.02    73.06    69.05    96.84
+  [ref] zipper: k=2 seed=7 indices=[7:9] of 240 -> ['007.png', '008.png']
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[DINO-VAD] Memory expanded: 16 images (2 original + 14 augmented, mode=rotate8)
+[HRS] zipper: rank=1099/2304, retained=0.99001, baseline median=0.125133, tail_scale=0.101277
+zipper             99.61    99.90    98.73    97.37    59.93    56.89    93.26
+
+Mean               97.69    98.52    96.86    97.46    63.93    63.97    94.51 (15/15 classes)
+Done!

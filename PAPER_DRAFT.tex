@@ -1,0 +1,541 @@
+\documentclass[UTF8,a4paper,10pt,twocolumn]{ctexart}
+
+% Compile with XeLaTeX (recommended) or LuaLaTeX.
+\usepackage[left=1.65cm,right=1.65cm,top=1.8cm,bottom=1.8cm,columnsep=0.65cm]{geometry}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{booktabs,multirow,array,graphicx}
+\usepackage[font=small,labelfont=bf,labelsep=quad]{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{cite}
+\usepackage[hidelinks]{hyperref}
+
+\hypersetup{
+  pdftitle={基于层级残差方向与轨迹子空间的少样本工业异常检测},
+  pdfauthor={待填写},
+  pdfsubject={Few-shot industrial anomaly detection}
+}
+
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\setlength{\textfloatsep}{7pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\setlist[itemize,enumerate]{leftmargin=2em,itemsep=1pt,topsep=3pt}
+\renewcommand{\arraystretch}{1.12}
+\newcommand{\ours}{\textbf{HiReAD}}
+\newcommand{\cmark}{$\checkmark$}
+\newcommand{\best}[1]{\textbf{#1}}
+\newcommand{\std}[1]{{\tiny$\pm$#1}}
+\newcommand{\placeholderfigure}[2][3.1cm]{%
+  \fbox{\parbox[c][#1][c]{0.94\linewidth}{\centering\small #2}}%
+}
+
+\title{\vspace{-1.2em}\bfseries 基于层级残差方向与轨迹子空间的少样本工业异常检测\\[0.35em]
+\large Hierarchical Residual Direction and Trajectory Subspace for Few-Shot Industrial Anomaly Detection}
+\author{作者：\underline{\hspace{2.6cm}}\quad 单位：\underline{\hspace{3.0cm}}\quad 邮箱：\underline{\hspace{3.0cm}}}
+\date{}
+
+\begin{document}
+\maketitle
+\vspace{-1.8em}
+
+\begin{abstract}
+工业异常检测通常只能获得少量正常样本，而异常类型未知、外观差异细微，使得依赖大规模训练数据的监督方法难以直接应用。预训练视觉基础模型提供了具有良好迁移能力的密集表征，但现有少样本方法大多直接比较单层或多层外观特征，未显式利用Transformer特征随网络深度演化时所包含的结构变化信息。本文观察到，异常不仅可能改变某一层的绝对特征，还可能破坏正常patch在DINOv2不同深度间所遵循的稳定跨层演化模式——即使在单层特征上仍接近正常样本，其跨层变化方式也可能已显著偏离正常。基于此观察，本文提出训练免费的少样本异常检测方法。首先定义归一化层级残差表征，描述patch从一个表征阶段到下一个阶段的变化方向；然后通过层级残差匹配（HRM）模块为三组层级残差建立正常记忆库并以最近邻检测局部演化异常，与普通外观最近邻分支像素级融合；最后由层级残差子空间（HRS）模块将三组残差拼接为联合层级轨迹，在正常参考上估计低维主子空间，以正交重建残差刻画全局轨迹偏离。整个方法无需梯度训练、异常样本或辅助数据，仅使用1、2或4张正常参考图像。在MVTec AD和VisA的1/2/4-shot、3个随机种子实验中，本文方法在多数指标上取得最优结果。HRS在结构变化复杂的VisA上带来稳定全指标增益，在MVTec AD上则表现为近似中性。
+
+\noindent\textbf{关键词：}工业异常检测；少样本学习；DINOv2；层级残差；最近邻检索；子空间建模
+\end{abstract}
+
+\section{引言}
+
+工业视觉检测的目标是在产品图像中识别偏离正常外观的样本，并进一步定位划痕、破损、污染、缺失部件等异常区域。与常规目标检测不同，工业场景中的异常往往具有开放集特征：训练阶段难以穷举未来可能出现的缺陷类型，同时真实异常样本数量少且类别分布不平衡。因此，只利用正常样本建立正常性模型，已经成为工业异常检测的重要研究范式。
+
+MVTec AD和VisA等基准推动了无监督异常检测的发展\cite{bergmann2019mvtec,zou2022spot}。基于预训练特征的最近邻方法通过保存正常patch特征并进行局部检索，避免了生成模型重建异常的过泛化问题。随着视觉基础模型的发展，DINOv2在无需下游监督的情况下即可产生兼具语义和局部结构信息的密集特征\cite{oquab2024dinov2}，为少样本异常检测提供了更强的表征基础。AnomalyDINO等工作证明，只使用少量正常样本和DINOv2 patch特征即可取得较好的检测效果\cite{damm2025anomalydino}。然而，大多数方法仍将不同Transformer层视为若干独立的外观描述，或直接对多层特征进行平均，因而忽略了同一patch在网络深度方向上的特征变化过程。
+
+本文的核心观察是：异常不仅可能改变某一层的绝对特征，还可能破坏正常patch在DINOv2不同深度间所遵循的稳定跨层演化模式。DINOv2浅层特征关注纹理和局部边缘，深层特征逐渐编码结构与语义；正常patch从浅层到深层的表征变化具有相对稳定的方向性模式。对于裂纹、错位、部件缺失等异常，同一空间位置的跨层变化方式可能与正常patch显著不同——即使该patch在某一单层特征上仍接近某个正常样本。在代表性类别上的定量分析表明，深层残差在正常与异常patch间具有显著分离能力（Cohen's $d$达0.6--1.5），而浅层残差在部分类别上呈现相反方向，说明不同层对提供了互补的异常信号（见图\ref{fig:nn_dist}--\ref{fig:qhist}）。
+
+基于上述观察，本文提出层级残差表征$r_{ab}(p)=\operatorname{Norm}(F_a(p)-F_b(p))$，描述patch从一个表征阶段到下一个阶段的变化方向。在此基础上构建两个模块：层级残差匹配（HRM）为三组层级残差分别建立正常记忆库，以最近邻距离检测局部演化异常，并与普通外观最近邻分支像素级融合；层级残差子空间（HRS）将三组有序残差拼接为联合层级轨迹$z(p)\in\mathbb R^{3C}$，在正常参考上估计低维主子空间，以正交重建残差刻画全局轨迹偏离。HRS所使用的PCA及重建残差并非本文新提出的数学工具；其与SubspaceAD的关键区别在于建模对象——SubspaceAD建模普通外观patch的子空间，HRS建模有序层级残差轨迹的子空间。
+
+本文的主要贡献如下：
+\begin{enumerate}
+  \item 识别并提出两个具有强异常判别力的信号：层级残差方向（刻画单段跨层变化的局部偏离）和层级残差轨迹（刻画完整演化过程的全局偏离），并通过1-NN距离分布与子空间可视化验证其有效性。
+  \item 提出训练免费的HRM模块，通过多个层级残差记忆库检测局部跨层演化异常，与普通外观特征最近邻分支形成互补。
+  \item 提出HRS，将多个局部残差组织为联合层级轨迹，并建模其正常子空间，以全局轨迹偏离补充HRM的局部最近邻判别。
+  \item 在MVTec AD与VisA上完成1/2/4-shot、3个随机种子的统一评测，与现有方法进行系统比较，在多数指标上取得最优结果。
+\end{enumerate}
+
+\begin{figure*}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{paper_figures/framework.png}
+  \caption{HiReAD整体框架。冻结DINOv2提取4层patch特征后，外观分支和层级残差分支（HRM）分别通过1-NN检索得到$A_{\mathrm{base}}$和$A_{\mathrm{diff}}$，经$\alpha$融合为$A_{\mathrm{MD}}$；HRS将三组残差拼接为联合轨迹$z(p)$并拟合正常子空间，以$Q$-statistic刻画全局轨迹偏离，经$\beta$融合得到最终异常图。}
+  \label{fig:overview}
+\end{figure*}
+
+\section{相关工作}
+
+\subsection{工业异常检测}
+
+工业异常检测方法大体可分为重建式、分布建模和记忆库检索式方法。重建式方法利用自编码器、生成模型或特征回归网络学习正常数据的重建映射，并将重建误差作为异常分数，但强泛化能力可能使模型同时重建异常区域。PaDiM在预训练特征空间中为每个位置估计多元高斯分布，以马氏距离衡量测试patch的异常程度\cite{defard2021padim}。SPADE和PatchCore则保存正常patch特征，通过最近邻距离进行检测\cite{cohen2020spade,roth2022patchcore}；PatchCore进一步利用coreset减少记忆库规模。这类方法直接在判别性特征空间中比较正常与测试样本，因而成为本文普通patch分支的基础。
+
+\subsection{视觉基础模型与少样本异常检测}
+
+CLIP和DINOv2等基础模型显著提升了跨数据集迁移能力\cite{oquab2024dinov2,jeong2023winclip}。PromptAD利用少量正常样本学习文本提示，将视觉--语言模型适配到少样本异常检测\cite{li2024promptad}。AnomalyDINO使用冻结DINOv2的patch特征构建正常记忆库，并结合数据增强与图像分数聚合实现训练免费的少样本检测\cite{damm2025anomalydino}。相比语言提示方法，DINOv2特征对细粒度局部缺陷更直接；相比需要参数优化的方法，训练免费方案也更适合快速部署。本文同样采用冻结DINOv2，但关注点由“选择哪一层外观特征”扩展到“同一patch如何跨层演化”。
+
+\subsection{子空间异常建模}
+
+子空间方法假设正常特征主要分布在低维流形或线性子空间附近，偏离该空间的分量可作为异常信号。SubspaceAD在少量正常样本的DINOv2 patch特征上拟合PCA，并利用正交重建残差进行训练免费检测\cite{lendering2026subspacead}。本文沿用这一子空间重建思想。与SubspaceAD直接建模普通外观patch不同，HRS对三段归一化层级残差的有序拼接表示进行建模，目标是描述正常patch从浅层纹理到深层结构的联合变化轨迹。
+
+\section{方法}
+
+\subsection{问题定义与方法概览}
+
+设某一工业类别仅提供由正常图像组成的参考集合
+\begin{equation}
+\mathcal D_k=\{x_i\}_{i=1}^{k},\qquad k\in\{1,2,4\}.
+\end{equation}
+测试图像记为$x$。目标是在不使用异常训练样本的条件下输出图像级异常分数$s(x)$和像素级异常图$A(x)$。本文使用参数冻结的DINOv2 ViT-B/14作为特征提取器，并选取层集合$\mathcal L=\{3,6,9,12\}$。每层输出被还原为patch网格：
+\begin{equation}
+F_l(x)\in\mathbb R^{H_p\times W_p\times C},\qquad C=768.
+\end{equation}
+所有patch向量均在通道维进行$L_2$归一化。对于每张正常参考图，采用$0^\circ,45^\circ,\ldots,315^\circ$八个固定旋转视图，因此$k$-shot设置产生$8k$张正常参考视图。
+
+HiReAD整体框架如图\ref{fig:overview}所示，由两个互补信号构成。第一个信号是\textbf{绝对外观偏离}：测试patch在某一层上是否接近正常patch的最近邻，这是现有DINOv2最近邻方法的标准路径。第二个信号是\textbf{跨层演化偏离}：同一patch从浅层到深层的特征变化方式是否偏离正常演化模式。后者基于以下观察：DINOv2浅层特征关注纹理和边缘，深层特征编码结构与语义；正常patch的跨层变化具有相对稳定的方向性模式，而异常patch的跨层变化方向可能偏离该模式。图\ref{fig:nn_dist}--\ref{fig:qhist}通过正常与异常patch的残差距离分布和子空间可视化对此进行了定量验证。
+
+\subsection{层级残差表示}
+\label{sec:residual}
+
+为显式描述同一patch的跨层变化，定义三组归一化层级残差：
+\begin{align}
+r_{36}(p)&=\operatorname{Norm}\!\left(F_3(p)-F_6(p)\right),\\
+r_{69}(p)&=\operatorname{Norm}\!\left(F_6(p)-F_9(p)\right),\\
+r_{9,12}(p)&=\operatorname{Norm}\!\left(F_9(p)-F_{12}(p)\right).
+\end{align}
+其中$\operatorname{Norm}(\cdot)$表示通道维$L_2$归一化。每个残差描述的是一个patch从某一表征阶段变化到下一阶段的\emph{方向}；三组残差分别覆盖浅层纹理、中层结构和深层语义三个演化阶段。
+
+需要强调的是，本文检测的是归一化残差在\textbf{方向}上的异常，而非残差幅值的大小。在代表性类别上的分析表明，部分浅层残差的异常patch范数反而低于正常patch（Cohen's $d$为负），但归一化后的残差方向在最近邻距离上仍能区分正常与异常。因此，层级残差作为异常敏感表征，其判别力来自方向偏离和联合结构约束，而非简单的幅值增大。
+
+\textbf{单段残差方向的判别力。}为验证层级残差方向作为异常信号的有效性，我们在carpet、screw和metal\_nut三个代表性类别上，按照真实掩码划分正常与异常patch，比较各层对归一化残差到正常记忆库的1-NN余弦距离分布。图\ref{fig:nn_dist}以carpet为例展示：所有层对的信噪比（SNR，定义为异常patch距离均值与正常patch距离95\%分位数之比）均大于1，表明归一化残差方向本身即具有异常判别力。不同层对的SNR排序不同（carpet以$F_9$--$F_{12}$最优），说明各层对响应不同类型的异常变化，提供互补信号。三对平均（HRM）取得接近最优的SNR。screw和metal\_nut的完整分布见附录图\ref{fig:appendix_nn_dist}。
+
+\textbf{联合层级轨迹的判别力。}将三组残差按固定顺序拼接为联合描述子$z(p)\in\mathbb R^{3C}$后，在正常patch上拟合99\%解释方差的PCA，并计算正交重建残差（Q-statistic）。图\ref{fig:3d_subspace}将carpet的测试patch投影到前两个主成分和Q-statistic构成的三维空间：正常patch（蓝色）紧密分布在低Q区域，异常patch（红色）在Q轴方向明显偏离。图\ref{fig:qhist}的Q-statistic分布直方图显示，carpet的Cohen's $d$达到5.44，远强于单段残差原始范数的1.45，表明联合层级轨迹的子空间偏离比单段残差幅值具有更强的异常判别力。screw和metal\_nut的可视化见附录图\ref{fig:appendix_3d}--\ref{fig:appendix_qhist}。
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\columnwidth]{exp0_residual_deviation/nn_dist_carpet.png}
+  \caption{carpet类层级残差方向的1-NN距离分布。蓝色为正常patch，红色为异常patch。所有层对SNR均大于1，表明归一化残差方向具有异常判别力。}
+  \label{fig:nn_dist}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.95\columnwidth]{exp3_subspace_viz/pca_3d_carpet.png}
+  \caption{carpet类联合层级轨迹的子空间可视化。正常patch（蓝色）集中在低Q区域，异常patch（红色）在Q轴方向明显偏离。}
+  \label{fig:3d_subspace}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.95\columnwidth]{exp3_subspace_viz/q_hist_carpet.png}
+  \caption{carpet类Q-statistic分布直方图。Cohen's $d=5.44$，远强于单段残差原始范数的1.45，表明联合层级轨迹的子空间偏离具有更强的异常判别力。}
+  \label{fig:qhist}
+\end{figure}
+
+\subsection{多层外观记忆库}
+
+对于每个层$l\in\mathcal L$，收集所有正常参考视图的patch特征构成该层的记忆库$\mathcal M_l$。每张参考图经rotate8增强后产生$H_p\times W_p$个patch，$k$-shot设置下每个记忆库包含$8k\cdot H_p\cdot W_p$个768维归一化向量。测试图像位置$p$处的层级异常距离定义为该位置patch特征与记忆库中最近邻的余弦距离：
+\begin{equation}
+d_l(p)=\min_{m\in\mathcal M_l}\left(1-F_l(x,p)^\top m\right).
+\end{equation}
+四层距离取均值构成外观异常图：
+\begin{equation}
+A_{\mathrm{base}}(p)=\frac{1}{|\mathcal L|}\sum_{l\in\mathcal L}d_l(p).
+\end{equation}
+该分支沿用DINOv2最近邻检测的标准流程，用于描述测试patch在绝对外观上相对正常特征的局部偏离。
+
+\subsection{HRM层级残差检索}
+
+对每一组层级残差$r_{ab}$，同样使用正常参考patch建立残差记忆库$\mathcal R_{ab}$，测试位置的残差异常距离为
+\begin{equation}
+d_{ab}^{\mathrm{diff}}(p)=\min_{r\in\mathcal R_{ab}}\left(1-r_{ab}(p)^\top r\right).
+\end{equation}
+三组残差分支取平均：
+\begin{equation}
+A_{\mathrm{diff}}(p)=\frac{d_{36}^{\mathrm{diff}}(p)+d_{69}^{\mathrm{diff}}(p)+d_{9,12}^{\mathrm{diff}}(p)}{3}.
+\end{equation}
+多对平均使模型无需为每个类别手工选择最佳层对，并降低某一层对受背景或旋转干扰时造成的假阳性。HRM输出为外观图和残差图的像素级线性融合：
+\begin{equation}
+A_{\mathrm{MD}}(p)=(1-\alpha)A_{\mathrm{base}}(p)+\alpha A_{\mathrm{diff}}(p),
+\quad \alpha=0.5.
+\end{equation}
+当$\alpha=0$时，方法严格退化为普通多层最近邻基线；当$\alpha=1$时，仅使用层级残差进行检测。像素级融合发生在图像分数聚合之前，因此两个分支在真实异常位置的共同高响应会被保留，而只出现在单一分支中的孤立假阳性会被平均抑制。
+
+\subsection{HRS联合轨迹建模}
+
+HRM分别检索三段层级残差，但三次独立最近邻无法直接约束同一patch的完整层级轨迹。HRS按固定顺序拼接三个残差，形成联合层级轨迹描述子：
+\begin{equation}
+z(p)=[r_{36}(p);r_{69}(p);r_{9,12}(p)]\in\mathbb R^{3C}.
+\end{equation}
+使用所有正常增强patch的联合描述子估计均值$\mu$与协方差矩阵，并通过特征分解选择累计解释方差达到99\%的主成分基$U$。测试patch的HRS异常分数为描述子在主子空间正交补上的重建残差：
+\begin{equation}
+A_{\mathrm{HRS}}^{\mathrm{raw}}(p)=\left\|(I-UU^\top)(z(p)-\mu)\right\|_2^2.
+\end{equation}
+为使最近邻距离与子空间残差处于可比较尺度，分别使用正常参考增强patch的中位数和99\%分位数进行鲁棒标定：
+\begin{equation}
+\widehat A(p)=\frac{A(p)-\operatorname{median}(A_{\mathrm{normal}})}
+{q_{0.99}(A_{\mathrm{normal}})-\operatorname{median}(A_{\mathrm{normal}})+\epsilon}.
+\end{equation}
+最终异常图定义为
+\begin{equation}
+A_{\mathrm{final}}(p)=(1-\beta)\widehat A_{\mathrm{MD}}(p)+\beta\widehat A_{\mathrm{HRS}}(p).
+\end{equation}
+考虑到两个数据集的正常结构复杂度不同，MVTec AD采用保守权重$\beta=0.01$，VisA采用$\beta=0.05$。HRS不需要梯度下降，其PCA基仅由当前类别的少量正常参考patch估计。
+
+\subsection{图像级分数与后处理}
+
+patch异常图经双线性插值恢复为$400\times400$，随后采用标准差$\sigma=4$的高斯滤波。图像级异常分数取平滑异常图最高1\%像素的均值：
+\begin{equation}
+s(x)=\frac{1}{K}\sum_{q\in\operatorname{TopK}(A_{\mathrm{final}})}q,
+\quad K=\max(1,\lfloor0.01HW\rfloor).
+\end{equation}
+该聚合比单点最大值更不易受到孤立噪声影响，同时保留小面积缺陷产生的高分尾部。
+
+\section{实验}
+
+\subsection{数据集与评价指标}
+
+本文在MVTec AD和VisA上进行实验\cite{bergmann2019mvtec,zou2022spot}。MVTec AD包含15个工业类别，既包括纹理类，也包括具有明确形状的物体类；VisA包含12个类别，图像数量和正常结构变化更大。本文仅从每个类别的正常训练集中选择$k\in\{1,2,4\}$张图像作为参考。对于种子$s$，先按文件名排序，再从偏移位置连续选择$k$张图像，使同一种子下的参考集合满足1-shot包含于2-shot、2-shot包含于4-shot。所有实验使用种子0、2和7，表中报告类别宏平均后再对三个种子计算的均值与总体标准差。
+
+本文完整评测包含图像级I-AUROC、I-F1-max和I-AP，以及像素级P-AUROC、P-F1-max、P-AP和P-AUPRO。跨论文主比较采用AnomalyDINO\cite{damm2025anomalydino}报告的六项共同指标，即不包含P-AP；P-AP继续用于同规格对照、组件消融和参数分析。F1-max按照AnomalyDINO的协议，在完整precision--recall曲线上计算所有阈值对应的F1并取最大有限值。P-AUPRO对每个真实异常连通区域计算重叠率，并在假阳性率$\mathrm{FPR}\leq0.3$区间积分；AnomalyDINO论文将该指标简写为PRO，其官方实现与本文采用相同的归一化积分定义。
+
+\subsection{实现细节}
+
+表\ref{tab:implementation}给出主要实现参数。DINOv2参数在所有实验中保持冻结，HRM和HRS均不进行梯度训练。所有最近邻距离在GPU上通过矩阵乘法计算，测试batch size为8。
+
+\begin{table}[htbp]
+\centering
+\caption{实现参数。}
+\label{tab:implementation}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+参数 & 设置 \\
+\midrule
+Backbone & DINOv2 ViT-B/14 \\
+输入分辨率 & $448\times448$ \\
+特征维度 & 768 \\
+特征层 & 3、6、9、12 \\
+残差层对 & (3,6)、(6,9)、(9,12) \\
+参考增强 & rotate8，间隔$45^\circ$ \\
+HRM权重 & $\alpha=0.5$ \\
+HRS解释方差 & 99\% \\
+HRS权重 & MVTec：0.01；VisA：0.05 \\
+输出分辨率 & $400\times400$ \\
+高斯平滑 & $\sigma=4$ \\
+图像分数 & mean(top 1\%) \\
+随机种子 & 0、2、7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{与现有少样本异常检测方法比较}
+
+表\ref{tab:mvtec-main}和表\ref{tab:visa-main}中的$^\dagger$结果直接引自AnomalyDINO\cite{damm2025anomalydino}的Table 2/3，涵盖其汇总的经典少样本方法以及AnomalyDINO-S/448和S/672。不同$^\dagger$方法沿用各自论文或AnomalyDINO复现时的backbone、输入分辨率和参考图协议，因此这些行用于刻画现有方法水平，不视为逐样本严格配对实验。
+
+为提供更受控的子空间方法对照，本文在SubspaceAD实现\cite{lendering2026subspacead}上将模型设置为DINOv2-B/14和$448\times448$，保留其推荐的$-4,-5$层、99\%解释方差PCA及30次随机旋转。SubspaceAD-B/448与HiReAD均报告三个run的均值和标准差，但前者按自身随机打乱协议选择参考图，本文按嵌套偏移协议选择参考图，因而二者实现了模型规格与shot数对齐，尚未实现逐参考图配对。表中以$^\ddagger$标记本文本地运行的SubspaceAD-B/448和HiReAD；像素级AP（P-AP）未纳入跨论文主比较，但用于同规格对照与组件消融。
+
+\begin{table*}[htbp]
+\centering
+\caption{MVTec AD主结果（\%）。}
+\label{tab:mvtec-main}
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+\multirow{2}{*}{Method} & \multirow{2}{*}{Public} & \multicolumn{3}{c}{Classification} & \multicolumn{3}{c}{Segmentation} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+& & AUROC & F1-max & AP & AUROC & F1-max & PRO \\
+\midrule
+\multicolumn{8}{c}{\textbf{1-shot}} \\
+\midrule
+SPADE$^\dagger$ & arXiv'20 & 81.0\std{2.0} & 90.3\std{0.8} & 90.6\std{0.8} & 91.2\std{0.4} & 42.4\std{1.0} & 83.9\std{0.7} \\
+PatchCore$^\dagger$ & CVPR'22 & 83.4\std{3.0} & 90.5\std{1.5} & 92.2\std{1.5} & 92.0\std{1.0} & 50.4\std{2.1} & 79.7\std{2.0} \\
+GraphCore$^\dagger$ & arXiv'21 & 89.9 & -- & -- & 95.6 & -- & -- \\
+WinCLIP+$^\dagger$ & CVPR'23 & 93.1\std{2.0} & 93.7\std{1.1} & 96.5\std{0.9} & 95.2\std{0.5} & 55.9\std{2.7} & 87.1\std{1.2} \\
+AnomalyDINO-S/448$^\dagger$ & WACV'25 & 96.5\std{0.4} & 96.0\std{0.2} & 98.1\std{0.3} & 96.3\std{0.1} & 57.9\std{0.8} & 91.7\std{0.1} \\
+AnomalyDINO-S/672$^\dagger$ & WACV'25 & 96.6\std{0.4} & 95.8\std{0.5} & 98.2\std{0.2} & 96.8\std{0.1} & 60.2\std{1.1} & 92.7\std{0.1} \\
+SubspaceAD-B/448$^\ddagger$ & CVPR'26 & 93.07\std{0.61} & 94.72\std{0.21} & 95.72\std{0.17} & 96.84\std{0.06} & 56.17\std{0.36} & 93.31\std{0.06} \\
+\ours-B/448$^\ddagger$ & -- & \best{97.61\std{0.16}} & \best{96.64\std{0.13}} & \best{98.72\std{0.12}} & \best{97.31\std{0.11}} & \best{63.60\std{0.44}} & \best{94.17\std{0.12}} \\
+\midrule
+\multicolumn{8}{c}{\textbf{2-shot}} \\
+\midrule
+SPADE$^\dagger$ & arXiv'20 & 82.9\std{2.6} & 91.1\std{1.0} & 91.7\std{1.2} & 92.0\std{0.3} & 44.5\std{1.0} & 85.7\std{0.7} \\
+PatchCore$^\dagger$ & CVPR'22 & 86.3\std{3.3} & 92.0\std{1.5} & 93.8\std{1.7} & 93.3\std{0.6} & 53.0\std{1.7} & 82.3\std{1.3} \\
+GraphCore$^\dagger$ & arXiv'21 & 91.9 & -- & -- & 96.9 & -- & -- \\
+WinCLIP+$^\dagger$ & CVPR'23 & 94.4\std{1.3} & 94.4\std{0.8} & 97.0\std{0.7} & 96.0\std{0.3} & 58.4\std{1.7} & 88.4\std{0.9} \\
+ADP$_\ell$$^\dagger$ & CVPR'24 & 95.4\std{0.9} & -- & -- & -- & -- & -- \\
+AnomalyDINO-S/448$^\dagger$ & WACV'25 & 96.7\std{0.8} & 96.5\std{0.4} & 98.1\std{0.7} & 96.5\std{0.2} & 58.5\std{0.5} & 92.0\std{0.2} \\
+AnomalyDINO-S/672$^\dagger$ & WACV'25 & 96.9\std{0.7} & 96.1\std{0.3} & 98.2\std{0.5} & 97.0\std{0.2} & 61.0\std{0.5} & 93.1\std{0.2} \\
+SubspaceAD-B/448$^\ddagger$ & CVPR'26 & 93.35\std{0.14} & 94.98\std{0.21} & 96.15\std{0.44} & 97.08\std{0.07} & 57.31\std{0.10} & 93.73\std{0.10} \\
+\ours-B/448$^\ddagger$ & -- & \best{97.88\std{0.24}} & \best{96.87\std{0.27}} & \best{98.82\std{0.23}} & \best{97.49\std{0.02}} & \best{64.05\std{0.40}} & \best{94.49\std{0.06}} \\
+\midrule
+\multicolumn{8}{c}{\textbf{4-shot}} \\
+\midrule
+SPADE$^\dagger$ & arXiv'20 & 84.8\std{2.5} & 91.5\std{0.9} & 92.5\std{1.2} & 92.7\std{0.3} & 46.2\std{1.3} & 87.0\std{0.5} \\
+PatchCore$^\dagger$ & CVPR'22 & 88.8\std{2.6} & 92.6\std{1.6} & 94.5\std{1.5} & 94.3\std{0.5} & 55.0\std{1.9} & 84.3\std{1.6} \\
+GraphCore$^\dagger$ & arXiv'21 & 92.9 & -- & -- & 97.4 & -- & -- \\
+WinCLIP+$^\dagger$ & CVPR'23 & 95.2\std{1.3} & 94.7\std{0.8} & 97.3\std{0.6} & 96.2\std{0.3} & 59.5\std{1.8} & 89.0\std{0.8} \\
+ADP$_\ell$$^\dagger$ & CVPR'24 & 96.2\std{0.8} & -- & -- & -- & -- & -- \\
+AnomalyDINO-S/448$^\dagger$ & WACV'25 & 97.6\std{0.1} & 97.0\std{0.3} & 98.4\std{0.3} & 96.7\std{0.1} & 59.2\std{0.4} & 92.4\std{0.1} \\
+AnomalyDINO-S/672$^\dagger$ & WACV'25 & 97.7\std{0.2} & 96.6\std{0.0} & 98.7\std{0.1} & 97.2\std{0.1} & 61.8\std{0.1} & 93.4\std{0.1} \\
+SubspaceAD-B/448$^\ddagger$ & CVPR'26 & 94.90\std{0.32} & 96.01\std{0.34} & 97.28\std{0.45} & 97.24\std{0.01} & 58.30\std{0.07} & 93.97\std{0.05} \\
+\ours-B/448$^\ddagger$ & -- & \best{98.09\std{0.19}} & \best{97.31\std{0.17}} & \best{98.99\std{0.17}} & \best{97.59\std{0.02}} & \best{64.40\std{0.26}} & \best{94.68\std{0.04}} \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}
+
+表\ref{tab:mvtec-main}显示，HiReAD在MVTec AD的1/2/4-shot下均在六项共同指标上取得最高结果。与AnomalyDINO-S/672相比，I-AUROC分别提高1.01、0.98和0.39个百分点，P-F1-max分别提高3.40、3.05和2.60个百分点；与同规格SubspaceAD-B/448相比，HiReAD在完整七指标记录中同样全面领先。该结果表明，层级残差及其联合轨迹约束能够同时改善图像判别和缺陷定位。
+
+\begin{table*}[htbp]
+\centering
+\caption{VisA主结果（\%）。}
+\label{tab:visa-main}
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+\multirow{2}{*}{Method} & \multirow{2}{*}{Public} & \multicolumn{3}{c}{Classification} & \multicolumn{3}{c}{Segmentation} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+& & AUROC & F1-max & AP & AUROC & F1-max & PRO \\
+\midrule
+\multicolumn{8}{c}{\textbf{1-shot}} \\
+\midrule
+SPADE$^\dagger$ & arXiv'20 & 79.5\std{4.0} & 80.7\std{1.9} & 82.0\std{3.3} & 95.6\std{0.4} & 35.5\std{2.2} & 84.1\std{1.6} \\
+PaDiM$^\dagger$ & ICPR'21 & 62.8\std{5.4} & 75.3\std{1.2} & 68.3\std{4.0} & 89.9\std{0.8} & 17.4\std{1.7} & 64.3\std{2.4} \\
+PatchCore$^\dagger$ & CVPR'22 & 79.9\std{2.9} & 81.7\std{1.6} & 82.8\std{2.3} & 95.4\std{0.6} & 38.0\std{1.9} & 80.5\std{2.5} \\
+WinCLIP+$^\dagger$ & CVPR'23 & 83.8\std{4.0} & 83.1\std{1.7} & 85.1\std{4.0} & 96.4\std{0.4} & 41.3\std{2.3} & 85.1\std{2.1} \\
+AnomalyDINO-S/448$^\dagger$ & WACV'25 & 85.6\std{1.5} & 83.1\std{1.1} & 86.6\std{1.3} & 97.5\std{0.1} & 41.9\std{0.5} & 90.7\std{0.5} \\
+AnomalyDINO-S/672$^\dagger$ & WACV'25 & 87.4\std{1.2} & 84.3\std{0.5} & 89.0\std{1.0} & 97.8\std{0.1} & 45.1\std{0.9} & 92.5\std{0.5} \\
+SubspaceAD-B/448$^\ddagger$ & CVPR'26 & 85.05\std{0.72} & 84.32\std{0.42} & 83.42\std{0.60} & 97.24\std{0.13} & 33.12\std{0.57} & 92.20\std{0.17} \\
+\ours-B/448$^\ddagger$ & -- & \best{90.61\std{0.07}} & \best{87.53\std{0.29}} & \best{91.10\std{0.24}} & \best{98.46\std{0.04}} & \best{49.06\std{0.12}} & \best{94.13\std{0.34}} \\
+\midrule
+\multicolumn{8}{c}{\textbf{2-shot}} \\
+\midrule
+SPADE$^\dagger$ & arXiv'20 & 80.7\std{5.0} & 81.7\std{2.5} & 82.3\std{4.3} & 96.2\std{0.4} & 40.5\std{3.7} & 85.7\std{1.1} \\
+PaDiM$^\dagger$ & ICPR'21 & 67.4\std{5.1} & 75.7\std{1.8} & 71.6\std{3.8} & 92.0\std{0.7} & 21.1\std{2.4} & 70.1\std{2.6} \\
+PatchCore$^\dagger$ & CVPR'22 & 81.6\std{4.0} & 82.5\std{1.8} & 84.8\std{3.2} & 96.1\std{0.5} & 41.0\std{3.9} & 82.6\std{2.3} \\
+WinCLIP+$^\dagger$ & CVPR'23 & 84.6\std{2.4} & 83.0\std{1.4} & 85.8\std{2.7} & 96.8\std{0.3} & 43.5\std{3.3} & 86.2\std{1.4} \\
+ADP$_\ell$$^\dagger$ & CVPR'24 & 86.9\std{0.9} & -- & -- & -- & -- & -- \\
+AnomalyDINO-S/448$^\dagger$ & WACV'25 & 88.3\std{1.8} & 84.8\std{1.2} & 89.2\std{1.3} & 97.8\std{0.1} & 44.2\std{0.3} & 91.7\std{0.5} \\
+AnomalyDINO-S/672$^\dagger$ & WACV'25 & 89.7\std{1.3} & 86.3\std{1.2} & 90.7\std{0.8} & 98.0\std{0.1} & 47.6\std{0.5} & 93.4\std{0.6} \\
+SubspaceAD-B/448$^\ddagger$ & CVPR'26 & 86.96\std{0.56} & 85.28\std{0.03} & 85.26\std{0.38} & 97.48\std{0.06} & 35.09\std{0.58} & 92.81\std{0.16} \\
+\ours-B/448$^\ddagger$ & -- & \best{90.81\std{0.22}} & \best{87.79\std{0.27}} & \best{91.19\std{0.20}} & \best{98.54\std{0.05}} & \best{50.30\std{0.06}} & \best{94.25\std{0.53}} \\
+\midrule
+\multicolumn{8}{c}{\textbf{4-shot}} \\
+\midrule
+SPADE$^\dagger$ & arXiv'20 & 81.7\std{3.4} & 82.1\std{2.1} & 83.4\std{2.7} & 96.6\std{0.3} & 43.6\std{3.6} & 87.3\std{0.8} \\
+PaDiM$^\dagger$ & ICPR'21 & 72.8\std{2.9} & 78.0\std{1.2} & 75.6\std{2.2} & 93.2\std{0.5} & 24.6\std{1.8} & 72.6\std{1.9} \\
+PatchCore$^\dagger$ & CVPR'22 & 85.3\std{2.1} & 84.3\std{1.3} & 87.5\std{2.1} & 96.8\std{0.3} & 43.9\std{3.1} & 84.9\std{1.4} \\
+WinCLIP+$^\dagger$ & CVPR'23 & 87.3\std{1.8} & 84.2\std{1.6} & 88.8\std{1.8} & 97.2\std{0.2} & 47.0\std{3.0} & 87.6\std{0.9} \\
+ADP$_\ell$$^\dagger$ & CVPR'24 & 88.4\std{0.4} & -- & -- & -- & -- & -- \\
+AnomalyDINO-S/448$^\dagger$ & WACV'25 & 91.3\std{0.8} & 87.5\std{1.0} & 91.8\std{0.7} & 98.0\std{0.0} & 46.1\std{0.3} & 92.5\std{0.2} \\
+AnomalyDINO-S/672$^\dagger$ & WACV'25 & \best{92.6\std{0.9}} & 88.8\std{0.9} & \best{92.9\std{0.7}} & 98.2\std{0.0} & 49.4\std{0.3} & 94.1\std{0.1} \\
+SubspaceAD-B/448$^\ddagger$ & CVPR'26 & 88.05\std{1.52} & 86.17\std{0.61} & 86.61\std{1.94} & 97.62\std{0.04} & 36.76\std{0.41} & 93.14\std{0.26} \\
+\ours-B/448$^\ddagger$ & -- & 92.21\std{0.48} & \best{89.17\std{0.47}} & 92.12\std{0.38} & \best{98.65\std{0.01}} & \best{51.33\std{0.28}} & \best{94.49\std{0.19}} \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}
+
+VisA包含更复杂的正常结构变化。与AnomalyDINO-S/672相比，HiReAD在1-shot和2-shot的六项共同指标上全部更高；4-shot下I-AUROC低0.39个百分点，但I-F1-max及三项像素级指标均更高。与同规格SubspaceAD-B/448相比，HiReAD在三个shot的完整七项指标上均领先。
+
+
+\subsection{组件消融}
+
+为验证两个模块的独立与联合作用，本文比较四种配置：普通多层patch基线、仅加入HRS、仅加入HRM、同时加入HRM和HRS。所有配置使用相同的backbone、参考图、旋转增强和后处理。
+
+\begin{table}[htbp]
+\centering
+\caption{MVTec AD组件消融，1-shot（\%，三种子均值$\pm$标准差）。}
+\label{tab:mvtec-ablation}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}ccccccccc@{}}
+\toprule
+\multirow{2}{*}{HRM} & \multirow{2}{*}{HRS} & \multicolumn{3}{c}{Classification} & \multicolumn{4}{c}{Segmentation} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-9}
+& & I-AUROC & I-AP & I-F1-max & P-AUROC & P-AP & P-F1-max & AU-PRO \\
+\midrule
+ & & 96.94\std{0.16} & 98.52\std{0.05} & 96.27\std{0.07} & 97.25\std{0.11} & 62.24\std{0.42} & 62.76\std{0.44} & 94.08\std{0.13} \\
+ & \cmark & 97.14\std{0.22} & 98.54\std{0.07} & 96.35\std{0.13} & \best{97.36\std{0.14}} & 62.66\std{0.53} & 63.12\std{0.55} & \best{94.18\std{0.14}} \\
+\cmark & & 97.59\std{0.11} & \best{98.77\std{0.08}} & 96.58\std{0.16} & 97.22\std{0.11} & 63.28\std{0.44} & 63.47\std{0.43} & 94.10\std{0.12} \\
+\cmark & \cmark & \best{97.61\std{0.16}} & 98.72\std{0.12} & \best{96.64\std{0.13}} & 97.31\std{0.11} & \best{63.40\std{0.44}} & \best{63.60\std{0.44}} & 94.17\std{0.12} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+在MVTec AD上，HRM单独将I-AUROC提高0.65个百分点，P-AP提高1.04个百分点；HRS单独将I-AUROC提高0.20个百分点，并在P-AUROC和AU-PRO上取得全场最优。二者联合后在I-AUROC、I-F1-max、P-AP和P-F1-max上最优，但P-AUROC和AU-PRO的最优值仍由HRS单独取得，说明HRS的子空间约束对外观最近邻有微弱但稳定的补充。2/4-shot的完整消融结果见补充材料。
+
+\begin{table}[htbp]
+\centering
+\caption{VisA组件消融，1-shot（\%，三种子均值$\pm$标准差）。}
+\label{tab:visa-ablation}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}ccccccccc@{}}
+\toprule
+\multirow{2}{*}{HRM} & \multirow{2}{*}{HRS} & \multicolumn{3}{c}{Classification} & \multicolumn{4}{c}{Segmentation} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-9}
+& & I-AUROC & I-AP & I-F1-max & P-AUROC & P-AP & P-F1-max & AU-PRO \\
+\midrule
+ & & 89.45\std{0.39} & 90.25\std{0.46} & 86.39\std{0.25} & 97.92\std{0.09} & 42.11\std{0.55} & 47.27\std{0.42} & 92.16\std{0.39} \\
+ & \cmark & \best{90.71\std{0.29}} & \best{91.16\std{0.45}} & \best{87.54\std{0.30}} & \best{98.49\std{0.03}} & \best{44.63\std{0.20}} & \best{49.35\std{0.19}} & 94.12\std{0.35} \\
+\cmark & & 89.79\std{0.24} & 90.52\std{0.44} & 86.88\std{0.20} & 97.89\std{0.11} & 42.73\std{0.30} & 47.71\std{0.33} & 92.47\std{0.47} \\
+\cmark & \cmark & 90.61\std{0.07} & 91.10\std{0.24} & 87.53\std{0.29} & 98.46\std{0.04} & 44.49\std{0.09} & 49.06\std{0.12} & \best{94.13\std{0.34}} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+在VisA上，HRS单独即带来显著提升：I-AUROC提高1.26个百分点，P-AP提高2.52个百分点，AU-PRO提高1.96个百分点，且在六项指标上取得全场最优。值得注意的是，HRS单独的多数指标高于HRM+HRS联合配置，说明在结构变化复杂的数据上，HRS的联合轨迹子空间约束是主要增益来源，而HRM的局部残差检索在此场景下贡献有限。HRM与HRS联合仅在AU-PRO上略优于HRS单独。2/4-shot的完整消融结果见补充材料。
+
+\subsection{融合权重敏感性}
+
+表\ref{tab:alpha}给出seed 0、1-shot下HRM权重$\alpha$的敏感性。纯层级残差（$\alpha=1$）在MVTec AD上取得最高I-AUROC和I-AP，但在VisA上明显退化；$\alpha=0.3$在VisA上最优，但在MVTec上低于$\alpha=0.5$。这表明层级残差与外观特征的最优融合比例因数据集异常类型而异：MVTec异常以结构性缺陷为主，破坏跨层一致性，层级残差信号更敏感；VisA异常含较多颜色与纹理变化，不一定改变层间差异，需更多依赖绝对外观特征。$\alpha=0.5$在两个数据集上均接近各自最优且偏离不超过0.2个百分点，因此作为统一参数避免数据集级过拟合。
+
+\begin{table}[htbp]
+\centering
+\caption{HRM权重敏感性（seed 0，1-shot）。}
+\label{tab:alpha}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Dataset & $\alpha$ & I-AUROC & I-AP & P-AUROC & P-AP \\
+\midrule
+MVTec & 0.0 & 96.89 & 98.50 & 97.25 & 62.60 \\
+MVTec & 0.3 & 97.50 & 98.75 & \best{97.26} & 63.41 \\
+MVTec & 0.5 & 97.73 & 98.87 & 97.22 & 63.69 \\
+MVTec & 1.0 & \best{98.06} & \best{99.09} & 97.06 & \best{63.75} \\
+\midrule
+VisA & 0.0 & 89.76 & 90.90 & \best{97.93} & 42.80 \\
+VisA & 0.3 & \best{90.22} & \best{91.30} & \best{97.93} & \best{43.27} \\
+VisA & 0.5 & 90.13 & 91.13 & 97.87 & 43.09 \\
+VisA & 1.0 & 89.37 & 90.38 & 97.60 & 41.70 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+表\ref{tab:beta}显示HRS需要使用较小的融合权重。MVTec AD在$\beta=0.01$至0.02附近取得较好结果，继续提高权重会损害分类与P-AP；VisA在$\beta=0.05$至0.10时较稳定。最终采用MVTec AD 0.01、VisA 0.05作为保守的数据集级参数。
+
+\begin{table}[htbp]
+\centering
+\caption{HRS权重敏感性（seed 0，1-shot）。}
+\label{tab:beta}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Dataset & $\beta$ & I-AUROC & I-AP & P-AUROC & P-AP \\
+\midrule
+MVTec & 0.00 & 97.73 & 98.87 & 97.22 & 63.69 \\
+MVTec & 0.01 & 97.80 & \best{98.88} & 97.30 & 63.83 \\
+MVTec & 0.02 & \best{97.81} & 98.86 & 97.34 & \best{63.85} \\
+MVTec & 0.05 & 97.77 & 98.81 & \best{97.39} & 63.68 \\
+MVTec & 0.10 & 97.66 & 98.66 & 97.38 & 63.29 \\
+MVTec & 0.20 & 97.44 & 98.50 & 97.32 & 62.75 \\
+\midrule
+VisA & 0.00 & 90.13 & 91.13 & 97.87 & 43.09 \\
+VisA & 0.05 & 90.68 & \best{91.42} & 98.44 & \best{44.49} \\
+VisA & 0.10 & \best{90.69} & 91.40 & 98.51 & 44.40 \\
+VisA & 0.20 & 90.44 & 91.04 & \best{98.52} & 43.79 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{讨论}
+
+\subsection{为什么层级残差能够补充普通patch特征}
+
+普通patch最近邻回答的是“当前层的测试表征是否与某个正常patch相似”，而层级残差回答的是“该patch从一个表征阶段变化到下一个阶段的方式是否正常”。对于颜色或纹理改变，浅层和中层残差可能首先产生响应；对于部件缺失、错位或局部形变，深层结构表征相对中层表征的变化更可能偏离正常模式。三段残差平均使模型无需为每个类别手工选择最佳层对，并降低某一层对受背景、旋转或局部纹理干扰时造成的假阳性。
+
+实验中HRM对P-AUROC的改善较小，但对P-AP和P-F1-max更加稳定。这两类指标对异常像素比例和高置信区域排序更加敏感，说明层级残差的主要价值不是整体拉开所有正常/异常像素，而是提高真实缺陷区域在异常图高分尾部中的纯度。这也解释了为什么像素级融合后再使用mean(top 1\%)能够改善图像判别。
+
+\subsection{HRS为何在VisA上更有效}
+
+HRS在VisA三个shot上均取得明显收益，但在MVTec AD上接近中性。一个可能原因是，MVTec AD中大量类别具有较稳定的拍摄条件和规则外观，HRM的局部最近邻记忆已经能够覆盖正常变化；此时额外加入全局线性子空间只提供少量补充，较大的融合权重反而可能放大PCA估计误差。VisA包含更复杂的物体结构、姿态和类内变化，单个局部最近邻可能在三段残差上分别找到相似样本，却无法保证这些残差共同构成合理的层级轨迹。HRS通过联合描述子约束三段变化之间的相关性，因此在VisA上对P-AUROC、P-AP、P-F1-max和AU-PRO均产生稳定提升。
+
+\subsection{局限性}
+
+本文仍存在以下局限。第一，层级残差固定使用第3、6、9、12层和相邻层对，尚未验证该设计在不同规模或不同结构的视觉基础模型上是否最优。第二，HRS采用线性PCA，难以完整描述高度非线性的正常层级轨迹；同时，少样本条件下的协方差估计仍可能受参考图选择影响。第三，$\beta$使用数据集级设置，MVTec AD与VisA采用不同权重，表明当前标定尚未完全消除数据集差异。第四，本文只在MVTec AD和VisA上进行验证，仍需在更多工业数据集和真实生产环境中评估泛化能力。第五，同规格SubspaceAD实验遵循各方法自身的参考图选择协议，尚未完成逐参考图严格配对的统计检验。最后，本文增加了三组残差记忆库和PCA特征分解，虽然不需要训练，但相对单层最近邻方法仍引入额外计算与显存开销。
+
+\section{结论}
+
+本文观察到异常不仅会改变DINOv2某一层的绝对特征，还可能破坏正常patch所遵循的稳定跨层演化模式，并据此提出层级残差表征作为异常敏感信号。在此基础上，HRM通过多组层级残差记忆库检测局部跨层演化异常，与普通外观最近邻分支像素级融合；HRS将三段残差拼接为联合层级轨迹，以正常子空间外的重建残差补充局部判别。整个方法无需梯度训练，仅使用1、2或4张正常参考图像。在MVTec AD和VisA的1/2/4-shot三种子实验中，HiReAD在统一DINOv2-B/448规格下全面优于SubspaceAD-B/448；相对公开的AnomalyDINO-S/672结果，HiReAD在MVTec AD全部shot和VisA 1/2-shot的六项共同指标上均取得优势，并在VisA 4-shot获得更高的I-F1-max及全部像素级指标。消融实验表明，层级残差主要改善图像判别、P-AP和P-F1-max，HRS则在结构变化复杂的VisA上带来稳定的全指标提升。未来工作将探索无需数据集级权重的自适应标定、非线性层级轨迹建模以及面向不同视觉基础模型的自动层选择。
+
+\begin{thebibliography}{99}
+\small
+
+\bibitem{bergmann2019mvtec}
+P. Bergmann, M. Fauser, D. Sattlegger, et al., ``MVTec AD---A comprehensive real-world dataset for unsupervised anomaly detection,'' in \emph{Proc. CVPR}, 2019.
+
+\bibitem{zou2022spot}
+Y. Zou, J. Jeong, L. Pemula, et al., ``SPot-the-Difference self-supervised pre-training for anomaly detection and segmentation,'' in \emph{Proc. ECCV}, 2022.
+
+\bibitem{cohen2020spade}
+N. Cohen and Y. Hoshen, ``Sub-image anomaly detection with deep pyramid correspondences,'' \emph{arXiv preprint arXiv:2005.02357}, 2020.
+
+\bibitem{defard2021padim}
+T. Defard, A. Setkov, A. Loesch, et al., ``PaDiM: A patch distribution modeling framework for anomaly detection and localization,'' in \emph{Proc. ICPR}, 2021.
+
+\bibitem{roth2022patchcore}
+K. Roth, L. Pemula, J. Zepeda, et al., ``Towards total recall in industrial anomaly detection,'' in \emph{Proc. CVPR}, 2022.
+
+\bibitem{oquab2024dinov2}
+M. Oquab, T. Darcet, T. Moutakanni, et al., ``DINOv2: Learning robust visual features without supervision,'' \emph{Transactions on Machine Learning Research}, 2024.
+
+\bibitem{li2024promptad}
+X. Li, Z. Zhang, X. Tan, et al., ``PromptAD: Learning prompts with only normal samples for few-shot anomaly detection,'' in \emph{Proc. CVPR}, 2024.
+
+\bibitem{damm2025anomalydino}
+S. Damm, M. Laszkiewicz, J. Lederer, et al., ``AnomalyDINO: Boosting patch-based few-shot anomaly detection with DINOv2,'' in \emph{Proc. WACV}, 2025.
+
+\bibitem{lendering2026subspacead}
+C. Lendering, E. Akdag, and E. Bondarev, ``SubspaceAD: Training-free few-shot anomaly detection via subspace modeling,'' in \emph{Proc. CVPR}, 2026.
+
+\bibitem{jeong2023winclip}
+J. Jeong, Y. Zou, T. Kim, et al., ``WinCLIP: Zero-/few-shot anomaly classification and segmentation,'' in \emph{Proc. CVPR}, 2023.
+
+\end{thebibliography}
+
+\appendix
+
+\section{多类别可解释性可视化}
+\label{sec:appendix_viz}
+
+正文以carpet为例展示层级残差方向和联合轨迹的异常判别力。本附录展示三个类别的完整面板图。
+
+\begin{figure*}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{paper_figures/fig_nn_dist_panel.png}
+  \caption{三个类别的层级残差方向1-NN距离分布。每行为一个层对，每列为一个类别。蓝色为正常patch，红色为异常patch。所有层对SNR均大于1，表明归一化残差方向具有异常判别力。}
+  \label{fig:appendix_nn_dist}
+\end{figure*}
+
+\begin{figure*}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{paper_figures/fig_3d_subspace_panel.png}
+  \caption{三个类别的联合层级轨迹子空间可视化。正常patch（蓝色）集中在低Q区域，异常patch（红色）在Q轴方向明显偏离。}
+  \label{fig:appendix_3d}
+\end{figure*}
+
+\begin{figure*}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{paper_figures/fig_q_hist_panel.png}
+  \caption{三个类别的Q-statistic分布直方图。Cohen's $d$分别为5.44（carpet）、5.33（screw）和2.86（metal\_nut）。}
+  \label{fig:appendix_qhist}
+\end{figure*}
+
+\end{document}

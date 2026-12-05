@@ -1,0 +1,36 @@
+/data2/zhangheyao/AAA/NAGL/NAGL/dinov2/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/data2/zhangheyao/AAA/NAGL/NAGL/dinov2/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/data2/zhangheyao/AAA/NAGL/NAGL/dinov2/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec bottle images 83 {'rank': 530, 'segment_ranks': [192, 209, 129], 'joint_variance': 0.9900275094270384, 'segment_variance': 0.9766518555067424}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec cable images 150 {'rank': 703, 'segment_ranks': [257, 276, 170], 'joint_variance': 0.9900351212158377, 'segment_variance': 0.9761085627074504}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec capsule images 132 {'rank': 642, 'segment_ranks': [231, 243, 168], 'joint_variance': 0.9900300960409096, 'segment_variance': 0.9757938364616143}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec carpet images 117 {'rank': 574, 'segment_ranks': [251, 214, 109], 'joint_variance': 0.9900006805596935, 'segment_variance': 0.9779847335870044}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec grid images 78 {'rank': 559, 'segment_ranks': [221, 212, 126], 'joint_variance': 0.9900244779324072, 'segment_variance': 0.9769464339250848}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec hazelnut images 110 {'rank': 638, 'segment_ranks': [233, 248, 157], 'joint_variance': 0.9900095804874424, 'segment_variance': 0.9760762148255218}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec leather images 124 {'rank': 579, 'segment_ranks': [251, 209, 119], 'joint_variance': 0.9900443348372931, 'segment_variance': 0.9772013212670365}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec metal_nut images 115 {'rank': 633, 'segment_ranks': [234, 248, 151], 'joint_variance': 0.9900222349702943, 'segment_variance': 0.9754931274329464}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec pill images 167 {'rank': 624, 'segment_ranks': [219, 248, 157], 'joint_variance': 0.9900177920471493, 'segment_variance': 0.9762156355899948}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec screw images 160 {'rank': 625, 'segment_ranks': [229, 241, 155], 'joint_variance': 0.9900112894464049, 'segment_variance': 0.9752844107863068}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec tile images 117 {'rank': 658, 'segment_ranks': [266, 258, 134], 'joint_variance': 0.9900205612864148, 'segment_variance': 0.976740796870363}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec toothbrush images 42 {'rank': 665, 'segment_ranks': [231, 262, 172], 'joint_variance': 0.9900473988639732, 'segment_variance': 0.9766503966972973}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec transistor images 100 {'rank': 705, 'segment_ranks': [250, 275, 180], 'joint_variance': 0.9900500067046529, 'segment_variance': 0.9756463395669325}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec wood images 79 {'rank': 616, 'segment_ranks': [254, 234, 128], 'joint_variance': 0.9900335375393057, 'segment_variance': 0.9766265725026675}
+[DINO-VAD] Memory expanded: 8 images (1 original + 7 augmented, mode=rotate8)
+mvtec zipper images 151 {'rank': 560, 'segment_ranks': [210, 211, 139], 'joint_variance': 0.9900265674308657, 'segment_variance': 0.9763373071443627}

@@ -1,0 +1,76 @@
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/home/zhangheyao/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+[DINOv2] model=dinov2_vits14, blocks=12, layers=[3, 6, 9, 12], patch=14, dim=384
+[base] model=dinov2_vits14, alpha=0.0, hrs=False, beta=0.05, bg_mask=True
+
+=== candle ===
+  candle: done (200 imgs)
+
+=== capsules ===
+  capsules: done (160 imgs)
+
+=== cashew ===
+  cashew: done (150 imgs)
+
+=== chewinggum ===
+  chewinggum: done (150 imgs)
+
+=== fryum ===
+  fryum: done (150 imgs)
+
+=== macaroni1 ===
+  macaroni1: done (200 imgs)
+
+=== macaroni2 ===
+  macaroni2: done (200 imgs)
+
+=== pcb1 ===
+  pcb1: done (200 imgs)
+
+=== pcb2 ===
+  pcb2: done (200 imgs)
+
+=== pcb3 ===
+  pcb3: done (201 imgs)
+
+=== pcb4 ===
+  pcb4: done (201 imgs)
+
+=== pipe_fryum ===
+  pipe_fryum: done (150 imgs)
+saved /data2/zhangheyao/AAA/TRY-7/PromptAD dinov2 hrm hrs/logs/admatch_vits_base_in672.npz
+
+class             ours  official    diff
+candle           87.75     87.78   -0.03
+capsules         97.82     98.23   -0.41
+cashew           81.22     78.46    2.76
+chewinggum       97.92     98.26   -0.34
+fryum            94.54     95.52   -0.98
+macaroni1        88.21     85.52    2.69
+macaroni2        67.01     60.13    6.88
+pcb1             91.30     88.16    3.14
+pcb2             84.55     85.21   -0.66
+pcb3             88.54     84.74    3.80
+pcb4             81.87     86.10   -4.23
+pipe_fryum       93.92     88.58    5.34
+MEAN             87.89     86.39    1.50
+
+Per-class pixel metrics:
+class           P-AUROC     P-AP     P-F1
+candle            99.28    35.36    41.01
+capsules          95.68    36.97    42.70
+cashew            99.38    67.07    65.48
+chewinggum        99.51    74.55    69.70
+fryum             97.19    43.80    47.69
+macaroni1         99.50    30.14    36.06
+macaroni2         98.87    14.43    21.58
+pcb1              99.25    85.65    80.99
+pcb2              96.29    32.97    39.82
+pcb3              97.15    43.56    50.69
+pcb4              96.22    27.37    33.58
+pipe_fryum        99.10    43.49    55.37
+MEAN              98.12    44.61    48.72
